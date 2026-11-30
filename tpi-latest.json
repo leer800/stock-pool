@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-11-29T19:24:34.688895+00:00",
+  "asOf": "2026-11-30T02:00:03.817543+00:00",
   "version": "0.4-expectations-event-history",
   "status": "live",
   "cacheSeconds": 300,
@@ -206,6 +206,13 @@
       },
       "items": [
         {
+          "title": "Don’t get trumped - The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRmh0cm1sN21ablBaeWtmMlBHcDVfc0I1ZndRY3RQMDlxRGttZDFUbGZYeFZ1dTMtYVR5MTk1U2xQNGlBcjBfOXlsSEl5VFpIblE2a2dtZmpKT1J5d0s0NjVDMUh4SmJ5bzlEeVlWR2VyWks3cDF6RVNpSFA1aEtpbUVMRDlSc0hhUk04N3BBaF90bFdXQThrcnJtaEx3Vk5mcllhNVJn0gGrAUFVX3lxTE1uRHdaN3B4MUR2ZGF6YUMxUElsQ2R0WjRwZU41QmhvOWpibnpSUjNXQzFMSl93OGxsRkNWMVV3MnE4VERYSkRBZG9EZkVXRjdESUtzeXNyRUREM3loRWdBdDBIVjJEY1JNem9ucVlNOWFCcTNhN1BHUWVxZG9Yckk4dUhhZ2RpenI3TUhjWmZpTHdveS1DZzhkMl8yZFFVREd6b1FqVmI5SzY5OA?oc=5",
+          "source": "The Times of India",
+          "publishedAt": "2026-11-27T01:44:00+00:00",
+          "phase": "monitoring"
+        },
+        {
           "title": "Trump says U.S. and Canada reached deal to delay 50% U.S. tariffs on Canadian imports - NPR",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5pSzhrd21rSldqYjJuV1lCdWxVbE8xWVhQM3pKRDltTDJrLWMtM09IUFFOR05LbllKd0VUblUxOTdwdHpTSjFIbktvTG9pVk5nT1JEMzl5RzRLMFhORC0zUDk5Nkx5aWlRUC1jc3dzWHo?oc=5",
           "source": "NPR",
@@ -225,13 +232,6 @@
           "source": "The New York Times",
           "publishedAt": "2026-08-18T07:00:00+00:00",
           "phase": "escalation"
-        },
-        {
-          "title": "Don’t get trumped - The Times of India",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRmh0cm1sN21ablBaeWtmMlBHcDVfc0I1ZndRY3RQMDlxRGttZDFUbGZYeFZ1dTMtYVR5MTk1U2xQNGlBcjBfOXlsSEl5VFpIblE2a2dtZmpKT1J5d0s0NjVDMUh4SmJ5bzlEeVlWR2VyWks3cDF6RVNpSFA1aEtpbUVMRDlSc0hhUk04N3BBaF90bFdXQThrcnJtaEx3Vk5mcllhNVJn0gGrAUFVX3lxTE1uRHdaN3B4MUR2ZGF6YUMxUElsQ2R0WjRwZU41QmhvOWpibnpSUjNXQzFMSl93OGxsRkNWMVV3MnE4VERYSkRBZG9EZkVXRjdESUtzeXNyRUREM3loRWdBdDBIVjJEY1JNem9ucVlNOWFCcTNhN1BHUWVxZG9Yckk4dUhhZ2RpenI3TUhjWmZpTHdveS1DZzhkMl8yZFFVREd6b1FqVmI5SzY5OA?oc=5",
-          "source": "The Times of India",
-          "publishedAt": "2026-11-27T01:44:00+00:00",
-          "phase": "monitoring"
         }
       ],
       "poolCategories": [
@@ -242,7 +242,7 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+tariffs+trade+exemption+delay+deal&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-11-29T19:24:33.445864+00:00",
+      "updatedAt": "2026-11-30T02:00:02.869204+00:00",
       "phaseLabel": "强硬升级",
       "pressureInteraction": "强硬升级与高压力并存，最容易出现高波动和后续政策修正。"
     },
@@ -251,12 +251,26 @@
       "name": "科技与出口管制",
       "phase": "escalation",
       "phaseCounts": {
-        "escalation": 2,
+        "escalation": 1,
         "softening": 0,
         "execution": 0,
-        "monitoring": 6
+        "monitoring": 7
       },
       "items": [
+        {
+          "title": "Trump's Contradictory AI Policies Roil Industry - 조선일보",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNLWNoa3pNSGRYdk05MWt3bmowUGx3R1JpajJHTE5HNlJ0WTA4cWNRNEhjMDFUMDVzeTZSZlNfRktia1pjb09jdWdfajFkQ3ZiWDBPNEpaYVdobWNoZlhpR2hBaDBoU2FHYVJhVi05ZFk2STlqRHUyWG5tN3I4Wmhha25kbmhBVFhS?oc=5",
+          "source": "조선일보",
+          "publishedAt": "2026-11-29T22:22:20+00:00",
+          "phase": "monitoring"
+        },
+        {
+          "title": "White House Says It Will Tighten China Export Curbs if Leak of Advanced AI Chips Is Confirmed - bloomingbit",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4zam5TQ0N2OXE0QTE1TEdjOUxOb1l2MkNGVThQNTRlem9HdVQ2cGQxbHRBY2pwSlVoTzQxMGdvenowNTNEQ1JDNGhrb3pNUVlhRnRUZg?oc=5",
+          "source": "bloomingbit",
+          "publishedAt": "2026-11-29T22:47:21+00:00",
+          "phase": "monitoring"
+        },
         {
           "title": "US-China Relations in the Trump 2.0 Era: A Timeline - China Briefing",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVl9rOHkwQl9VYldidlJVajgtZzY4VE5TQmt6eEQ2czIxaTk5N3Ywd3diVXdCT3dKVmhUNmxMRjJ0UnJKdGE2TUtuNklrdWx4UTVGZG5kY1pvWnNEWUhkdmZ5WkV3R0plREV6aTlGc1JEUHVQeG02VzRsVE82OERteXhsMGNfTEVPMllnN0p3?oc=5",
@@ -265,24 +279,10 @@
           "phase": "monitoring"
         },
         {
-          "title": "Trump to break ground on massive Arizona chip plant expansion projected to generate 21,000 jobs - New York Post",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdXVEZzUzN1pHdG82YnhFZnlQUDVXUGtUcHRiU3JjUTRkcngyT19qNnh6QURWZGhHNXVWcFU0NnlKNGt6dUlqSzBJbmozVVYxMnhaMUVZdU5OaEdfNzAweGpuOHl2eUJUc0xsR2FGVkl0clI0eUVuTjJibVpDanVpenJqalhhWURDU3lWM2hsajcwNXEzODNQYUx1M3pQVjhSQWVXbkxWbXE3endpWFBqRlhhQ09FSE5mZ1oxYURJbXJtejdfWXhKdkQxbG1VdG8?oc=5",
-          "source": "New York Post",
-          "publishedAt": "2026-11-28T19:57:00+00:00",
-          "phase": "monitoring"
-        },
-        {
-          "title": "Huawei Advances AI Semiconductor Trio Amid U.S. Sanctions - 조선일보",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTGw2ZEdLeHQzUzZiUnlXc1FWX19yS1ktNVR6bWRtcE1HUW5YVGdBNUh1RmpzNzd0T2RsakVBMXNUNlBoOE1pOFY3SW5vWFNsZ1pITUFtZ05ucldNRFY5TlJrTmxrQTFZVnh4c0VibnBVMVZOVTdMa1FYWmY5QWVqT3NBREYtTzlr?oc=5",
-          "source": "조선일보",
-          "publishedAt": "2026-11-27T20:49:41+00:00",
-          "phase": "escalation"
-        },
-        {
-          "title": "Huawei’s AI-chip push reportedly comes with a thank-you for Trump - Digg",
-          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFB3ZHpOd0U3MmhuRjAtVGFON1hxcVlEWmVZdjNZekgwNGtuajFxbW9MaElnVmhoTVJVcXpiS1V2dXBLMlRL?oc=5",
-          "source": "Digg",
-          "publishedAt": "2026-11-27T11:46:16+00:00",
+          "title": "The BR International Trade Report: November 2026 - Blank Rome LLP",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSVdVSFduOHNDeWdxVmhPRUs2ZUF4alV2aVhiSG1tSnNRa1dWcXZnMEYtMnBxMm9hUF9KTmhlRWc4UGs3QVdqMGxKd1poZmVIYTFpTVUzTUdqZHJlbVhrSkRmU3VweWJkVDRHQ05QekJEZ09BMWdXR1N3YUxJTE1ET21HZzFEaG5kaU55UzVNNHQ2eG01?oc=5",
+          "source": "Blank Rome LLP",
+          "publishedAt": "2026-11-09T08:00:00+00:00",
           "phase": "monitoring"
         }
       ],
@@ -294,7 +294,7 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+semiconductor+AI+export+controls+sanctions+waiver&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-11-29T19:24:33.445130+00:00",
+      "updatedAt": "2026-11-30T02:00:02.877744+00:00",
       "phaseLabel": "强硬升级",
       "pressureInteraction": "强硬升级与高压力并存，最容易出现高波动和后续政策修正。"
     },
@@ -346,7 +346,7 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+military+strike+ceasefire+talks+sanctions&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-11-29T19:24:33.418570+00:00",
+      "updatedAt": "2026-11-30T02:00:02.830915+00:00",
       "phaseLabel": "强硬升级",
       "pressureInteraction": "强硬升级与高压力并存，最容易出现高波动和后续政策修正。"
     },
@@ -355,38 +355,38 @@
       "name": "财政、税收与产业补贴",
       "phase": "escalation",
       "phaseCounts": {
-        "escalation": 1,
+        "escalation": 4,
         "softening": 0,
         "execution": 0,
-        "monitoring": 7
+        "monitoring": 4
       },
       "items": [
         {
-          "title": "Why Trump Is Throwing His Weight Behind a Hollywood Tax Credit - Time Magazine",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUE41a3lwYTE2RjR3UUYwSGplLXBHdVJLYW5QVFllSWg1OTh0UXZCNE1pcXM2Yl9NSjdONjByYTB4dzRKUFZtUElkbDQ0T3ljR0xERzl0UE9jTFNPaTdrV0xfZDlVVF9uUE9iTzZDMHlqVVlyNkpPZzRLUGplaHJZWTMwMTlDbmVHNFQ2SG5fOUhUNWdPOUlQZWN1djJSY0dm?oc=5",
-          "source": "Time Magazine",
-          "publishedAt": "2026-11-16T08:00:00+00:00",
+          "title": "Pro/Con: Trump's failed tariffs are making our lives more expensive - Duluth News Tribune",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQY29nYWFLcTI0TlhTSjJ6TkR1MEpoWjcxck5LVTV4a3Z6SXVYWm9ZVmp3UksxbFpHSFYyY3IxeXlOLVFLTnNMN0pQclBlWVZacUJQdzdNVWx2LVVGSmlTcVFvQ2lRcUM1STZYLTFQdW9rMmFNTWtsTTQ4WFRUOVYwbTRsZUp0bEhLNDNEX1BUTWFhemRVVGhZNFpMV29iWjcwcC1NOFRBbXI0Zm43X0U2R1NMUGNiUQ?oc=5",
+          "source": "Duluth News Tribune",
+          "publishedAt": "2026-11-29T17:58:28+00:00",
+          "phase": "escalation"
+        },
+        {
+          "title": "How the Trump Tax Plan Will Affect You - SmartAsset",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0yOGRVTHVrTU96REFGZGRfS1pxMk5KNzJ3azZVOU51cGt1d2lxSXBKT3hXVWpHd0dSV0FvZlh4czdJZ05KWlM5UHhhZlRGQWVuZzQ5M25zYk1PdXd5Vm1FalZZd2lpVVBFTHFkRWlvTzVyc2l4LWI1NXcxanFRVms?oc=5",
+          "source": "SmartAsset",
+          "publishedAt": "2026-11-17T08:00:00+00:00",
           "phase": "monitoring"
         },
         {
-          "title": "Trump Tax Law 2025: What Changed and How It Affects Your Taxes - Kiplinger",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5lMWNMMWpEVkt4bFBZdUZCNDNUOWg3UndTbnZzOElhN3hxS3B6UXEtUktIb2FLa3daSUxlNGE5QWRpcFlBZ1Nwc3pINERwSEd0cEZsSWpyaUZadnp4cHZRQkVVd0M?oc=5",
-          "source": "Kiplinger",
-          "publishedAt": "2026-11-13T08:00:00+00:00",
-          "phase": "monitoring"
+          "title": "“No Exceptions, Even for Allies”: Trump Renews Tariff Offensive, Facing a Dilemma Between Fiscal Gains and Diplomatic Costs - https://economy.ac/",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1TYy1rczhtakRVdkpRSks2VlhxUHUwQ2xlVlhGaTEzRGRTYlR1dmRwZk04SXd6cl9Dbk16MFMxbVp6dDJwTHZHSGZNQk5jZlEtcjV6THR0UQ?oc=5",
+          "source": "https://economy.ac/",
+          "publishedAt": "2026-11-29T01:48:34+00:00",
+          "phase": "escalation"
         },
         {
-          "title": "Republican Megabill Trades Essential Support to Low-Income People for Skewed Tax Cuts - Center on Budget and Policy Priorities",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcmhGejlFclBFVFBOOEhLVWU4eTlrbE5wMDNta3ZqQzB4ZElpMXpsS0JjdjkzSnVSRWVCZ1NLWm1HWkhGTGx6bnJFdW9iYVlBbXBxeXNUcEFMamJ5dVBCUzJoaTZIZnZUV3ROZ3dMbS0wa0F2WFJJa3I2cnU0NVhkZmZLVUxLbktodEJWcWRHZW9QOFB5Sy0xNGVWSFNId05yT3R0SlBZOHkxZWJOYmlDWGpLdHEzbG9hX1E?oc=5",
-          "source": "Center on Budget and Policy Priorities",
-          "publishedAt": "2026-02-11T08:00:00+00:00",
-          "phase": "monitoring"
-        },
-        {
-          "title": "Trump's tariffs are causing harm to American manufacturers instead of benefiting them - PBS",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZ0ZTS1RRSng2bnJVYUs3NHNOdll3V1FGR2FrVnVqMENaRlJXNDZFY09xN0ZFN0Nla1pMTFo5RW5FOU90TXNXbDNWQ2lxV1JFWTYwUjZ5dV9VZGlQZmlXN0tMOGJ4N1RsYkJJVXFRRHZXWF9kZmhnd2NGaDVKMkM0Nmw2aWlQQzdOMHVuQzh1ZEFxMENNWlJfLVF2RkJpMGhlbXlXYm1uMExJRUZtUWIxb3B0MWVIWkIwcE1XWWdn?oc=5",
-          "source": "PBS",
-          "publishedAt": "2026-03-18T07:00:00+00:00",
+          "title": "Trump Targets Retirement Savings, Tax Incentives in New Tariffs - 조선일보",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdE5fZ2hpaHhUMVVwb2FjTkFYY0NTUkRaOW5sanNXbFg5RElwNWRfTDRmc1E5R0twbzlKY2NkdjlGeWVMbVhCcUVOaV9IbUJRekcwR3J2VnZGbndKc1g1S3VyLUVjM2d5bUctWUwwcF9iYzBWZDB5QVdBMDhCVHRzWUkzYzg?oc=5",
+          "source": "조선일보",
+          "publishedAt": "2026-11-26T21:58:54+00:00",
           "phase": "escalation"
         }
       ],
@@ -398,7 +398,7 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+tax+spending+budget+manufacturing+subsidy+policy&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-11-29T19:24:33.726504+00:00",
+      "updatedAt": "2026-11-30T02:00:02.847438+00:00",
       "phaseLabel": "强硬升级",
       "pressureInteraction": "强硬升级与高压力并存，最容易出现高波动和后续政策修正。"
     }
@@ -406,7 +406,7 @@
   "policyEventErrors": {},
   "institutionalCrowding": {
     "status": "live",
-    "asOf": "2026-11-29T19:24:34.686668+00:00",
+    "asOf": "2026-11-30T02:00:03.814250+00:00",
     "aggregateScore": 71.7,
     "aggregateLabel": "偏高",
     "highRiskCount": 5,
@@ -1932,7 +1932,7 @@
           ],
           "method": "EPS修正来自Yahoo当前、30日前和60日前一致预期；收入修正由每日时点快照计算。"
         },
-        "scoreChange7d": -2.1,
+        "scoreChange7d": 5.7,
         "historyStatus": {
           "points": 56,
           "firstDate": "2026-08-04",
@@ -4271,7 +4271,7 @@
           ],
           "method": "EPS修正来自Yahoo当前、30日前和60日前一致预期；收入修正由每日时点快照计算。"
         },
-        "scoreChange7d": -0.3,
+        "scoreChange7d": 3.6,
         "historyStatus": {
           "points": 56,
           "firstDate": "2026-08-04",
@@ -5095,8 +5095,8 @@
           "breakDate": "2026-10-14",
           "firstCutDate": null,
           "lagDays": null,
-          "waitingDays": 46,
-          "label": "股价已先跌46天，机构尚未下调"
+          "waitingDays": 47,
+          "label": "股价已先跌47天，机构尚未下调"
         },
         "targetEvents": [
           {
@@ -6590,7 +6590,7 @@
           ],
           "method": "EPS修正来自Yahoo当前、30日前和60日前一致预期；收入修正由每日时点快照计算。"
         },
-        "scoreChange7d": -10.2,
+        "scoreChange7d": 2.2,
         "historyStatus": {
           "points": 56,
           "firstDate": "2026-08-04",
@@ -8908,7 +8908,7 @@
           ],
           "method": "EPS修正来自Yahoo当前、30日前和60日前一致预期；收入修正由每日时点快照计算。"
         },
-        "scoreChange7d": -12.5,
+        "scoreChange7d": 0.0,
         "historyStatus": {
           "points": 56,
           "firstDate": "2026-08-04",
@@ -9752,8 +9752,8 @@
           "breakDate": "2026-10-14",
           "firstCutDate": null,
           "lagDays": null,
-          "waitingDays": 46,
-          "label": "股价已先跌46天，机构尚未下调"
+          "waitingDays": 47,
+          "label": "股价已先跌47天，机构尚未下调"
         },
         "targetEvents": [
           {
@@ -13242,7 +13242,7 @@
           ],
           "method": "EPS修正来自Yahoo当前、30日前和60日前一致预期；收入修正由每日时点快照计算。"
         },
-        "scoreChange7d": 4.4,
+        "scoreChange7d": 7.5,
         "historyStatus": {
           "points": 56,
           "firstDate": "2026-08-04",
