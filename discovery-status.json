@@ -1,14 +1,14 @@
 {
   "version": 1,
   "status": "success",
-  "attemptedAt": "2026-12-02T06:50:34.710016+00:00",
-  "attemptedDate": "2026-12-02",
-  "dataDate": "2026-12-02",
+  "attemptedAt": "2026-12-03T11:26:21.671816+00:00",
+  "attemptedDate": "2026-12-03",
+  "dataDate": "2026-12-03",
   "message": "主动发现数据已更新。",
   "counts": {
-    "signals": 141,
-    "papers": 0,
-    "candidates": 62
+    "signals": 170,
+    "papers": 41,
+    "candidates": 64
   },
   "warnings": []
 }
