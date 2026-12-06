@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-06T01:03:29.137936+00:00",
+  "asOf": "2026-12-06T08:57:42.446487+00:00",
   "version": "0.4-expectations-event-history",
   "status": "live",
   "cacheSeconds": 300,
@@ -242,7 +242,7 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+tariffs+trade+exemption+delay+deal&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-12-06T01:03:27.667553+00:00",
+      "updatedAt": "2026-12-06T08:57:41.477154+00:00",
       "phaseLabel": "强硬升级",
       "pressureInteraction": "强硬升级与高压力并存，最容易出现高波动和后续政策修正。"
     },
@@ -252,11 +252,18 @@
       "phase": "softening",
       "phaseCounts": {
         "escalation": 0,
-        "softening": 2,
+        "softening": 1,
         "execution": 0,
-        "monitoring": 6
+        "monitoring": 7
       },
       "items": [
+        {
+          "title": "Trump Initially Demanded 50% of Nvidia’s China Chip Sales, CEO Says - Newsweek",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZnVmbjM0bHZibjk0MmRiS1UyUVluNFk0Y1BOVVlmWXktaWR0bW14UUQyZzdHNkNXRGJhVHVZRTRuSXZ4UE90aVR0ZnlBYkRUZno3Wk1mQ1MtSE1tUkxLdmZDRFdKMzBqYUVDM1JFOGkzVXpMeEQyRXhXMXF2aDhTenp0S18xS1ZTc1Z2ZlVPZFRtOXlfVml4dDVBY2JlRzA?oc=5",
+          "source": "Newsweek",
+          "publishedAt": "2026-12-05T14:17:00+00:00",
+          "phase": "monitoring"
+        },
         {
           "title": "Jensen Huang Admits Chinese Smuggling of AI Chips; Trump Says He 'May Withdraw Support' - BigGo Finance",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE81VFV4US1CU0xfbG1VdTZkSHZzWXVZMF9OaDJBVmZHeGpwdXdGV0FCNUhVTjJ1emhEbml3NnF2R1NtZGlnVVIzbkNUajVlSmVaQ2NMUTVWU1JvcXF1c2lteTc2ZnpUT0s1OTlLMngwajVXSFVoLUE?oc=5",
@@ -277,13 +284,6 @@
           "source": "China Briefing",
           "publishedAt": "2026-11-26T08:00:00+00:00",
           "phase": "monitoring"
-        },
-        {
-          "title": "The BR International Trade Report: November 2026 - Blank Rome LLP",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSVdVSFduOHNDeWdxVmhPRUs2ZUF4alV2aVhiSG1tSnNRa1dWcXZnMEYtMnBxMm9hUF9KTmhlRWc4UGs3QVdqMGxKd1poZmVIYTFpTVUzTUdqZHJlbVhrSkRmU3VweWJkVDRHQ05QekJEZ09BMWdXR1N3YUxJTE1ET21HZzFEaG5kaU55UzVNNHQ2eG01?oc=5",
-          "source": "Blank Rome LLP",
-          "publishedAt": "2026-11-09T08:00:00+00:00",
-          "phase": "monitoring"
         }
       ],
       "poolCategories": [
@@ -294,7 +294,7 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+semiconductor+AI+export+controls+sanctions+waiver&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-12-06T01:03:27.499228+00:00",
+      "updatedAt": "2026-12-06T08:57:41.363032+00:00",
       "phaseLabel": "软化/谈判",
       "pressureInteraction": "已出现软化措辞，需等待延期、豁免或正式协议确认。"
     },
@@ -331,11 +331,11 @@
           "phase": "softening"
         },
         {
-          "title": "Trump threatens more strikes on Iran as Tehran warns of 'fearless' response - BBC",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FVXdyTnl5aUpzSmVjVzl6ZzB4bGxFSmhxaEhGQ2xCdl84M0hZYkxqdGFUcmlUTV93TUJFejllckdnVFNUVFREcnlIX3duNGgwN0VUVHE1RlhKQQ?oc=5",
-          "source": "BBC",
+          "title": "Trump says ceasefire ‘over’ after U.S., Iran trade attacks but that talks can continue - NBC News",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORjNtd1V3TWhyd0hDQzlLOGJQUlhobGw3VTlJYnp0a3Ayak9tdEIzSXFJekhiNXFiRnZjSEZxN1dFczZtUVRWM0REcnRCSDZnVW9aUkFpeDhRUWhlSnM2YTFzRXMzdTlielRWOU96c1BBaDIxSlFFbnVpazF4M01TUGxFY2RzSnVnQ21UV29YOFk4c3VIeDhTZ3JpX1VHcXhEb0ZlQ0x5SF9pYVdobzZ0dmdxQlRNZnc?oc=5",
+          "source": "NBC News",
           "publishedAt": "2026-07-08T07:00:00+00:00",
-          "phase": "escalation"
+          "phase": "softening"
         }
       ],
       "poolCategories": [
@@ -346,7 +346,7 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+military+strike+ceasefire+talks+sanctions&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-12-06T01:03:27.722331+00:00",
+      "updatedAt": "2026-12-06T08:57:41.471282+00:00",
       "phaseLabel": "强硬升级",
       "pressureInteraction": "强硬升级与高压力并存，最容易出现高波动和后续政策修正。"
     },
@@ -398,7 +398,7 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+tax+spending+budget+manufacturing+subsidy+policy&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-12-06T01:03:27.900404+00:00",
+      "updatedAt": "2026-12-06T08:57:41.502422+00:00",
       "phaseLabel": "强硬升级",
       "pressureInteraction": "强硬升级与高压力并存，最容易出现高波动和后续政策修正。"
     }
@@ -406,7 +406,7 @@
   "policyEventErrors": {},
   "institutionalCrowding": {
     "status": "live",
-    "asOf": "2026-12-06T01:03:29.135717+00:00",
+    "asOf": "2026-12-06T08:57:42.444214+00:00",
     "aggregateScore": 68.9,
     "aggregateLabel": "偏高",
     "highRiskCount": 5,
