@@ -1,17 +1,14 @@
 {
   "version": 1,
   "status": "success",
-  "attemptedAt": "2026-12-10T00:00:40.151485+00:00",
-  "attemptedDate": "2026-12-10",
-  "dataDate": "2026-12-10",
+  "attemptedAt": "2026-12-11T02:33:36.169722+00:00",
+  "attemptedDate": "2026-12-11",
+  "dataDate": "2026-12-11",
   "message": "主动发现数据已更新。",
   "counts": {
-    "signals": 135,
-    "papers": 15,
-    "candidates": 59
+    "signals": 172,
+    "papers": 38,
+    "candidates": 61
   },
-  "warnings": [
-    "arXiv Speculative decoding: CalledProcessError: Command '['curl', '--location', '--silent', '--show-error', '--max-time', '30', '--user-agent', 'StockDiscoveryEngine/0.",
-    "arXiv Inference serving: CalledProcessError: Command '['curl', '--location', '--silent', '--show-error', '--max-time', '30', '--user-agent', 'StockDiscoveryEngine/0."
-  ]
+  "warnings": []
 }
