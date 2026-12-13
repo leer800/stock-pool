@@ -1,11 +1,11 @@
 {
-  "asOf": "2026-12-12T11:14:19.991396+00:00",
+  "asOf": "2026-12-13T03:01:39.083756+00:00",
   "version": "0.4-expectations-event-history",
   "status": "live",
   "cacheSeconds": 300,
   "summary": "压力处于高位，重点观察政策是否出现延期、豁免或谈判措辞软化。",
   "index": {
-    "value": 79.5,
+    "value": 79.3,
     "zone": "extreme_pressure",
     "change5d": 3.9
   },
@@ -14,15 +14,15 @@
       "id": "approval",
       "name": "净支持率",
       "weight": 0.25,
-      "pressureScore": 82.4,
-      "value": "-23.0pt",
-      "changeLabel": "较约30日前 -10.0pt",
+      "pressureScore": 81.6,
+      "value": "-22.5pt",
+      "changeLabel": "较约30日前 -0.5pt",
       "direction": "净支持率下降增加压力",
       "interpretation": "民调越弱，强硬政策的政治承受空间越小。",
       "updatedAt": "2026-12-10T12:00:00+00:00",
       "freshness": "current",
       "freshnessLabel": "跟随源站更新",
-      "sourceName": "Pollfinity 聚合 · 23项有效民调",
+      "sourceName": "Pollfinity 聚合 · 22项有效民调",
       "sourceTier": "aggregator",
       "sourceUrl": "https://pollfinity.com/averages"
     },
@@ -36,8 +36,8 @@
       "direction": "收益率上升增加压力",
       "interpretation": "融资成本越高，财政与市场承受力越弱。",
       "updatedAt": "2026-12-11T19:59:55+00:00",
-      "freshness": "live",
-      "freshnessLabel": "最新交易时点",
+      "freshness": "delayed",
+      "freshnessLabel": "最近交易日",
       "sourceName": "Yahoo Finance 市场数据",
       "sourceTier": "market",
       "sourceUrl": "https://finance.yahoo.com/quote/%5ETNX/"
@@ -52,8 +52,8 @@
       "direction": "指数上升增加压力",
       "interpretation": "波动率抬升意味着政策冲击更难被市场消化。",
       "updatedAt": "2026-12-11T21:17:30+00:00",
-      "freshness": "live",
-      "freshnessLabel": "最新交易时点",
+      "freshness": "delayed",
+      "freshnessLabel": "最近交易日",
       "sourceName": "Yahoo Finance 市场数据",
       "sourceTier": "market",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EMOVE/"
@@ -68,8 +68,8 @@
       "direction": "下跌增加压力",
       "interpretation": "股市回撤会强化政策反馈；上涨则释放压力。",
       "updatedAt": "2026-12-11T21:39:52+00:00",
-      "freshness": "live",
-      "freshnessLabel": "最新交易时点",
+      "freshness": "delayed",
+      "freshnessLabel": "最近交易日",
       "sourceName": "Yahoo Finance 市场数据",
       "sourceTier": "market",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EGSPC/"
@@ -84,8 +84,8 @@
       "direction": "指数上升增加压力",
       "interpretation": "波动率抬升意味着政策冲击更难被市场消化。",
       "updatedAt": "2026-12-11T21:15:01+00:00",
-      "freshness": "live",
-      "freshnessLabel": "最新交易时点",
+      "freshness": "delayed",
+      "freshnessLabel": "最近交易日",
       "sourceName": "Yahoo Finance 市场数据",
       "sourceTier": "market",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EVIX/"
@@ -111,7 +111,7 @@
     {
       "id": "political",
       "name": "政治承受力",
-      "score": 82.4,
+      "score": 81.6,
       "components": [
         "净支持率"
       ],
@@ -155,42 +155,42 @@
     {
       "date": "2026-10-22",
       "label": "10.22",
-      "value": 80.2
+      "value": 80.0
     },
     {
       "date": "2026-10-29",
       "label": "10.29",
-      "value": 67.2
+      "value": 67.0
     },
     {
       "date": "2026-11-05",
       "label": "11.05",
-      "value": 86.7
+      "value": 86.5
     },
     {
       "date": "2026-11-12",
       "label": "11.12",
-      "value": 66.2
+      "value": 66.0
     },
     {
       "date": "2026-11-19",
       "label": "11.19",
-      "value": 88.8
+      "value": 88.6
     },
     {
       "date": "2026-11-27",
       "label": "11.27",
-      "value": 69.5
+      "value": 69.3
     },
     {
       "date": "2026-12-04",
       "label": "12.04",
-      "value": 75.6
+      "value": 75.4
     },
     {
       "date": "2026-12-11",
       "label": "12.11",
-      "value": 83.3
+      "value": 83.1
     }
   ],
   "policyEvents": [
@@ -242,7 +242,7 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+tariffs+trade+exemption+delay+deal&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-12-12T11:14:19.392604+00:00",
+      "updatedAt": "2026-12-13T03:01:38.177607+00:00",
       "phaseLabel": "强硬升级",
       "pressureInteraction": "强硬升级与高压力并存，最容易出现高波动和后续政策修正。"
     },
@@ -294,7 +294,7 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+semiconductor+AI+export+controls+sanctions+waiver&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-12-12T11:14:19.323545+00:00",
+      "updatedAt": "2026-12-13T03:01:37.947138+00:00",
       "phaseLabel": "进入执行",
       "pressureInteraction": "政策进入执行阶段，市场压力不再等同于政策会立即撤回。"
     },
@@ -317,13 +317,6 @@
           "phase": "escalation"
         },
         {
-          "title": "Trump signals shift to economic pressure on Iran over new military strikes - Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZUp2OWhnVmxOYkpZTTM5TEktOUY1REswc3Roc04zNDNKbDAwQl9ib2JhZ1QtbHY3UHJXc2JjVkNYam5WNVJPR1lNNnlmS3ZkX253WTJtRE9ESG1BdnVSanQxWk9MR2NDeG15dlpzaEZrTm1Rcnowc1RLRmlaSnNPVmJxRHBUU0M1RWlqNTlSYmtDbW1zRzVDZHNkSk5SR1RWMWFmeVVMUHBCNzlJeVZmXzEyeURfd015SmfSAb8BQVVfeXFMUFFkMFhlblVNbUtKdmNacEI5cHVJRjJJbW44VXFoQzkwNXozeEoxZHFIWHZ2aEllSGpEQkYwVXhQV210LUFsMUloaWFZVXlQdmJjcTBOb2JmdzlaWnVyQkcxSUd1eGFtMzRUaW1BaktraDBxcnJGZjNvSjBJSXpaMzJtLTBPcGgyaWE2ZHE1TkhkY19ZRXdqR1Vubk1JbVJJMDZ6d2w1dmwtVVZPb244OGtYeW1pRC1tN2p1b3BiZlU?oc=5",
-          "source": "Al Jazeera",
-          "publishedAt": "2026-08-10T07:00:00+00:00",
-          "phase": "escalation"
-        },
-        {
           "title": "U.S. and Iran pause fighting, Trump dismisses concerns of dwindling stockpiles - CNBC",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE51SzJtbzRPcjctRkx3Z0x3aGJUdm5zaEtkNExTLXYwczlGNUNxZ2V3VTZ4Wm9BOG1JUHdpM3licHFJVWU3d1RGRlE2bFlMN1NNSEFIQ3pPaS00TmpPcVdrODNaSFlWVDBSWTRqZTRn0gFzQVVfeXFMUDNxZFJCcW1MQVBXb3JrWWxhSFVLTVBOQlhFOVl3Nm9PT2xtLURudDkydFdsaUM5RmZUWUx3S1JpUjNCZkNTLU9EVWw0MWxCRlhvNWpQRGJscFE2bmZnNVRVUUJMOFIwRnJtX25RN2EtcWJMSQ?oc=5",
           "source": "CNBC",
@@ -336,6 +329,13 @@
           "source": "Jewish Telegraphic Agency",
           "publishedAt": "2026-09-23T07:00:00+00:00",
           "phase": "escalation"
+        },
+        {
+          "title": "Trump threatens more strikes on Iran as Tehran warns of 'fearless' response - BBC",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FVXdyTnl5aUpzSmVjVzl6ZzB4bGxFSmhxaEhGQ2xCdl84M0hZYkxqdGFUcmlUTV93TUJFejllckdnVFNUVFREcnlIX3duNGgwN0VUVHE1RlhKQQ?oc=5",
+          "source": "BBC",
+          "publishedAt": "2026-07-08T07:00:00+00:00",
+          "phase": "escalation"
         }
       ],
       "poolCategories": [
@@ -346,7 +346,7 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+military+strike+ceasefire+talks+sanctions&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-12-12T11:14:19.325179+00:00",
+      "updatedAt": "2026-12-13T03:01:37.923837+00:00",
       "phaseLabel": "强硬升级",
       "pressureInteraction": "强硬升级与高压力并存，最容易出现高波动和后续政策修正。"
     },
@@ -398,7 +398,7 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+tax+spending+budget+manufacturing+subsidy+policy&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-12-12T11:14:19.436051+00:00",
+      "updatedAt": "2026-12-13T03:01:38.192063+00:00",
       "phaseLabel": "强硬升级",
       "pressureInteraction": "强硬升级与高压力并存，最容易出现高波动和后续政策修正。"
     }
@@ -406,8 +406,8 @@
   "policyEventErrors": {},
   "institutionalCrowding": {
     "status": "live",
-    "asOf": "2026-12-12T11:14:19.990062+00:00",
-    "aggregateScore": 67.3,
+    "asOf": "2026-12-13T03:01:39.082461+00:00",
+    "aggregateScore": 67.2,
     "aggregateLabel": "偏高",
     "highRiskCount": 5,
     "coverage": {
@@ -1824,7 +1824,7 @@
             "volume": 24085700
           }
         ],
-        "score": 83.6,
+        "score": 83.1,
         "zone": "distribution_risk",
         "label": "派发风险",
         "evidence": [
@@ -1843,7 +1843,7 @@
           "return5d": -6.8,
           "return20d": -28.2,
           "drawdown3m": -35.3,
-          "targetRaises45d": 9,
+          "targetRaises45d": 8,
           "targetCuts45d": 4,
           "analystCount": 49,
           "epsChange30d": 0.1,
@@ -1865,7 +1865,7 @@
             },
             "revenue": {
               "current": 17056738549.0,
-              "value30dAgo": 17055182990.0,
+              "value30dAgo": 17055313180.0,
               "value60dAgo": 13058084460.0,
               "change30d": 0.0,
               "change60d": 30.6,
@@ -1885,7 +1885,7 @@
               },
               "revenue": {
                 "current": 17056738549.0,
-                "value30dAgo": 17055182990.0,
+                "value30dAgo": 17055313180.0,
                 "value60dAgo": 13058084460.0,
                 "change30d": 0.0,
                 "change60d": 30.6,
@@ -1952,7 +1952,7 @@
           ],
           "method": "EPS修正来自Yahoo当前、30日前和60日前一致预期；收入修正由每日时点快照计算。"
         },
-        "scoreChange7d": 4.1,
+        "scoreChange7d": 3.6,
         "historyStatus": {
           "points": 65,
           "firstDate": "2026-08-04",
@@ -2902,8 +2902,8 @@
           "breakDate": "2026-10-14",
           "firstCutDate": null,
           "lagDays": null,
-          "waitingDays": 59,
-          "label": "股价已先跌59天，机构尚未下调"
+          "waitingDays": 60,
+          "label": "股价已先跌60天，机构尚未下调"
         },
         "targetEvents": [
           {
@@ -4280,21 +4280,21 @@
         "metrics": {
           "bullishShare": 89.8,
           "bullishShare3mAgo": 91.8,
-          "targetMean": 1431.69,
+          "targetMean": 1420.58,
           "targetMedian": 1500.0,
           "targetLow": 361.0,
           "targetHigh": 3000.0,
-          "targetUpside": 89.2,
+          "targetUpside": 87.7,
           "return5d": 4.1,
           "return20d": -5.2,
           "drawdown3m": -31.0,
           "targetRaises45d": 0,
           "targetCuts45d": 0,
           "analystCount": 45,
-          "epsChange30d": -0.0,
-          "epsChange60d": 0.2,
-          "revenueChange30d": 0.2,
-          "revenueChange60d": 0.4
+          "epsChange30d": 0.1,
+          "epsChange60d": 0.3,
+          "revenueChange30d": 0.3,
+          "revenueChange60d": 0.5
         },
         "expectations": {
           "primaryPeriod": "0q",
@@ -4302,18 +4302,18 @@
             "period": "0q",
             "endDate": "2026-11-30",
             "eps": {
-              "current": 38.2881,
+              "current": 38.3243,
               "value30dAgo": 38.29128,
               "value60dAgo": 38.21061,
-              "change30d": -0.0,
-              "change60d": 0.2
+              "change30d": 0.1,
+              "change60d": 0.3
             },
             "revenue": {
-              "current": 61941998650.0,
+              "current": 61987453200.0,
               "value30dAgo": 61832643300.0,
               "value60dAgo": 61665126930.0,
-              "change30d": 0.2,
-              "change60d": 0.4,
+              "change30d": 0.3,
+              "change60d": 0.5,
               "historyStatus": "ready"
             }
           },
@@ -4322,18 +4322,18 @@
               "period": "0q",
               "endDate": "2026-11-30",
               "eps": {
-                "current": 38.2881,
+                "current": 38.3243,
                 "value30dAgo": 38.29128,
                 "value60dAgo": 38.21061,
-                "change30d": -0.0,
-                "change60d": 0.2
+                "change30d": 0.1,
+                "change60d": 0.3
               },
               "revenue": {
-                "current": 61941998650.0,
+                "current": 61987453200.0,
                 "value30dAgo": 61832643300.0,
                 "value60dAgo": 61665126930.0,
-                "change30d": 0.2,
-                "change60d": 0.4,
+                "change30d": 0.3,
+                "change60d": 0.5,
                 "historyStatus": "ready"
               }
             },
@@ -4341,14 +4341,14 @@
               "period": "+1q",
               "endDate": "2027-02-28",
               "eps": {
-                "current": 42.18166,
+                "current": 42.19737,
                 "value30dAgo": 42.24979,
                 "value60dAgo": 42.12014,
-                "change30d": -0.2,
-                "change60d": 0.1
+                "change30d": -0.1,
+                "change60d": 0.2
               },
               "revenue": {
-                "current": 67421281440.0,
+                "current": 67437410480.0,
                 "value30dAgo": null,
                 "value60dAgo": null,
                 "change30d": null,
@@ -6775,7 +6775,7 @@
             "revenue": {
               "current": 3895483880.0,
               "value30dAgo": 3156204700.0,
-              "value60dAgo": 3152202030.0,
+              "value60dAgo": 3151989910.0,
               "change30d": 23.4,
               "change60d": 23.6,
               "historyStatus": "ready"
@@ -6795,7 +6795,7 @@
               "revenue": {
                 "current": 3895483880.0,
                 "value30dAgo": 3156204700.0,
-                "value60dAgo": 3152202030.0,
+                "value60dAgo": 3151989910.0,
                 "change30d": 23.4,
                 "change60d": 23.6,
                 "historyStatus": "ready"
@@ -10274,8 +10274,8 @@
           "breakDate": "2026-10-14",
           "firstCutDate": null,
           "lagDays": null,
-          "waitingDays": 59,
-          "label": "股价已先跌59天，机构尚未下调"
+          "waitingDays": 60,
+          "label": "股价已先跌60天，机构尚未下调"
         },
         "targetEvents": [
           {
@@ -13786,7 +13786,7 @@
           "analystCount": 58,
           "epsChange30d": 4.3,
           "epsChange60d": 4.5,
-          "revenueChange30d": 19.5,
+          "revenueChange30d": 19.7,
           "revenueChange60d": 19.5
         },
         "expectations": {
@@ -13803,9 +13803,9 @@
             },
             "revenue": {
               "current": 130265250480.0,
-              "value30dAgo": 109043188870.0,
+              "value30dAgo": 108813797290.0,
               "value60dAgo": 108976837760.0,
-              "change30d": 19.5,
+              "change30d": 19.7,
               "change60d": 19.5,
               "historyStatus": "ready"
             }
@@ -13823,9 +13823,9 @@
               },
               "revenue": {
                 "current": 130265250480.0,
-                "value30dAgo": 109043188870.0,
+                "value30dAgo": 108813797290.0,
                 "value60dAgo": 108976837760.0,
-                "change30d": 19.5,
+                "change30d": 19.7,
                 "change60d": 19.5,
                 "historyStatus": "ready"
               }
@@ -14936,14 +14936,14 @@
       "freshness": "current",
       "freshnessLabel": "跟随源站更新",
       "updatedAt": "2026-12-10T12:00:00+00:00",
-      "sourceName": "Pollfinity 聚合 · 23项有效民调",
+      "sourceName": "Pollfinity 聚合 · 22项有效民调",
       "sourceUrl": "https://pollfinity.com/averages"
     },
     {
       "id": "ust10y",
       "name": "10年期美债",
-      "freshness": "live",
-      "freshnessLabel": "最新交易时点",
+      "freshness": "delayed",
+      "freshnessLabel": "最近交易日",
       "updatedAt": "2026-12-11T19:59:55+00:00",
       "sourceName": "Yahoo Finance 市场数据",
       "sourceUrl": "https://finance.yahoo.com/quote/%5ETNX/"
@@ -14951,8 +14951,8 @@
     {
       "id": "move",
       "name": "债券波动率",
-      "freshness": "live",
-      "freshnessLabel": "最新交易时点",
+      "freshness": "delayed",
+      "freshnessLabel": "最近交易日",
       "updatedAt": "2026-12-11T21:17:30+00:00",
       "sourceName": "Yahoo Finance 市场数据",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EMOVE/"
@@ -14960,8 +14960,8 @@
     {
       "id": "spx",
       "name": "标普500",
-      "freshness": "live",
-      "freshnessLabel": "最新交易时点",
+      "freshness": "delayed",
+      "freshnessLabel": "最近交易日",
       "updatedAt": "2026-12-11T21:39:52+00:00",
       "sourceName": "Yahoo Finance 市场数据",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EGSPC/"
@@ -14969,8 +14969,8 @@
     {
       "id": "vix",
       "name": "股市恐慌",
-      "freshness": "live",
-      "freshnessLabel": "最新交易时点",
+      "freshness": "delayed",
+      "freshnessLabel": "最近交易日",
       "updatedAt": "2026-12-11T21:15:01+00:00",
       "sourceName": "Yahoo Finance 市场数据",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EVIX/"
