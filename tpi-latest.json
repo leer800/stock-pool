@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-13T17:59:51.089742+00:00",
+  "asOf": "2026-12-14T08:01:57.046165+00:00",
   "version": "0.4-expectations-event-history",
   "status": "live",
   "cacheSeconds": 300,
@@ -78,7 +78,7 @@
       "id": "vix",
       "name": "股市恐慌",
       "weight": 0.15,
-      "pressureScore": 78.9,
+      "pressureScore": 78.8,
       "value": "23.25",
       "changeLabel": "近5日 +1.58",
       "direction": "指数上升增加压力",
@@ -155,12 +155,12 @@
     {
       "date": "2026-10-22",
       "label": "10.22",
-      "value": 80.0
+      "value": 79.9
     },
     {
       "date": "2026-10-29",
       "label": "10.29",
-      "value": 67.0
+      "value": 66.9
     },
     {
       "date": "2026-11-05",
@@ -242,19 +242,19 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+tariffs+trade+exemption+delay+deal&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-12-13T17:59:50.353906+00:00",
+      "updatedAt": "2026-12-14T08:01:56.457903+00:00",
       "phaseLabel": "强硬升级",
       "pressureInteraction": "强硬升级与高压力并存，最容易出现高波动和后续政策修正。"
     },
     {
       "id": "technology",
       "name": "科技与出口管制",
-      "phase": "softening",
+      "phase": "escalation",
       "phaseCounts": {
-        "escalation": 0,
-        "softening": 1,
+        "escalation": 2,
+        "softening": 0,
         "execution": 1,
-        "monitoring": 6
+        "monitoring": 5
       },
       "items": [
         {
@@ -265,25 +265,25 @@
           "phase": "monitoring"
         },
         {
-          "title": "US-China Relations in the Trump 2.0 Era: A Timeline - China Briefing",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVl9rOHkwQl9VYldidlJVajgtZzY4VE5TQmt6eEQ2czIxaTk5N3Ywd3diVXdCT3dKVmhUNmxMRjJ0UnJKdGE2TUtuNklrdWx4UTVGZG5kY1pvWnNEWUhkdmZ5WkV3R0plREV6aTlGc1JEUHVQeG02VzRsVE82OERteXhsMGNfTEVPMllnN0p3?oc=5",
-          "source": "China Briefing",
-          "publishedAt": "2026-11-26T08:00:00+00:00",
+          "title": "U.S. Trade Representative Blasts Biden Administration for \"Letting South Korean Firms Build Massive Chip Capacity in China\" - BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MUTF5NGgyYjJ2b0RfajN0dTloQ2xQbUlzUXlCbkJxQ2xIbDQxSjlZZUJxaVR4NS1IcmtWaW5JdENKWlktVVhBb1BrN1oyeEJJeVI2WjM0UVZxNmUwYmhqdkFra3ltTFExUEZBbldmYVVOeGNOWUE?oc=5",
+          "source": "BigGo Finance",
+          "publishedAt": "2026-12-13T22:55:00+00:00",
           "phase": "monitoring"
         },
         {
-          "title": "BIS Issues New Export Controls Targeting Remote Access To Advanced U.S. AI Technology - Legal 500",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPcHFadWdnSDQ3VnhwaG8yZVg5WDl3R0lNUFJYbnh4QUJSdHhnS0xfRmhuSExGcy03NUpIRmJKdUQwa2xLSlp2LU9GUUdtNmFNc2xyR0xkN2FuOUhPU1VBajZFWkpyRTE2T3o5THp1bDM5MnhXUWJwa2NQMHJMdTVORkFQT3hjYVJUOTVTSWZWQkM1cTlZQk8tQXJEcDdHUXp2bnFPX3hyVmNKWUNnWF8wVkduQzNHUklqS1k2NEN3OW1FUl9WWjNka2hFRkkycFhoUjE0TW9xYzRhMlBuZHF1aU9PclNUUGgz?oc=5",
-          "source": "Legal 500",
-          "publishedAt": "2026-11-30T18:51:54+00:00",
-          "phase": "monitoring"
+          "title": "US won’t bow to China threats over chip curbs, says trade chief - ANI News",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPenkyUWJ0VlZ1YVFubGZaeTAxUDhHRTB6RnFhT0I3dDB0UUhmb3V2cXlnaWZObWJ2eWNpUUxEc1BaWjRXYkFDd0ZSeVdoSDhud3dtRC1nMmFPb0pLUGZvSEZZNFRvWjRNSThkUEZtMEhjNl84bGhibVNQc0RlWWtYMUZPVV9HMjExVDNmeC1jUDZCZWhTczdEck10QU9mc2ZfWDJQakdCSjRDWlBxa1BFLVUwdVg3VG9N?oc=5",
+          "source": "ANI News",
+          "publishedAt": "2026-12-13T23:25:00+00:00",
+          "phase": "escalation"
         },
         {
-          "title": "Trump administration approved shipment of nearly 900,000 AI chips to China - The Hill",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPU21ybUlsOHNXaXhtcDgwZDhSUHZVNVZNaW9ycDJVQThjcHFwc2IwbS1fN3czVHJnMksyZEpadmh6R2gyQU5lWlZOdUVfSzdoUHN5ZVZJMXFNWkZFTE51enRlOU9RVzZjeHpBUHBSSFVhT0R2RHNpRFVZazcxdFM3ctIBhgFBVV95cUxNQmd1aDAzVWFnVmNtRmZfU1k3V1ZvLUNUd2hPWmNoclBMZWh6Q0RDb2d0eTNJRDRNUnZfUm56aGZXVGo4SHc4VlFiT3E4b3lvRUtvMWwzQ2kyZ3pFR1BENjFlLTFvbFJOWi1jdzlxdVFJMFZCTVllNV9CRnQwaDhzcWxVSjExQQ?oc=5",
-          "source": "The Hill",
-          "publishedAt": "2026-11-19T08:00:00+00:00",
-          "phase": "execution"
+          "title": "Greer says US will keep chip controls despite China threats as AI talks stall - Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9OQl85NVc3V3d6WGdDNDljdkowaDZuUVI3cGt5Z2Q2VHVTa1dVV3RmWnZGUV9xd3QtSUdTLUJ4Wk5lR3B1bGx0RW5LY3JlYTBLYktUY3BkTG1aUHV3eEFUSDZDWlY0YUdqOWV0WjBXdVJPcXlCY0Mw?oc=5",
+          "source": "Crypto Briefing",
+          "publishedAt": "2026-12-13T23:43:42+00:00",
+          "phase": "escalation"
         }
       ],
       "poolCategories": [
@@ -294,9 +294,9 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+semiconductor+AI+export+controls+sanctions+waiver&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-12-13T17:59:50.127414+00:00",
-      "phaseLabel": "软化/谈判",
-      "pressureInteraction": "已出现软化措辞，需等待延期、豁免或正式协议确认。"
+      "updatedAt": "2026-12-14T08:01:56.322853+00:00",
+      "phaseLabel": "强硬升级",
+      "pressureInteraction": "强硬升级与高压力并存，最容易出现高波动和后续政策修正。"
     },
     {
       "id": "geopolitical",
@@ -346,67 +346,17 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+military+strike+ceasefire+talks+sanctions&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-12-13T17:59:50.150626+00:00",
-      "phaseLabel": "强硬升级",
-      "pressureInteraction": "强硬升级与高压力并存，最容易出现高波动和后续政策修正。"
-    },
-    {
-      "id": "fiscal",
-      "name": "财政、税收与产业补贴",
-      "phase": "escalation",
-      "phaseCounts": {
-        "escalation": 1,
-        "softening": 0,
-        "execution": 0,
-        "monitoring": 7
-      },
-      "items": [
-        {
-          "title": "Why Trump Is Throwing His Weight Behind a Hollywood Tax Credit - Time Magazine",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUE41a3lwYTE2RjR3UUYwSGplLXBHdVJLYW5QVFllSWg1OTh0UXZCNE1pcXM2Yl9NSjdONjByYTB4dzRKUFZtUElkbDQ0T3ljR0xERzl0UE9jTFNPaTdrV0xfZDlVVF9uUE9iTzZDMHlqVVlyNkpPZzRLUGplaHJZWTMwMTlDbmVHNFQ2SG5fOUhUNWdPOUlQZWN1djJSY0dm?oc=5",
-          "source": "Time Magazine",
-          "publishedAt": "2026-11-16T08:00:00+00:00",
-          "phase": "monitoring"
-        },
-        {
-          "title": "Trump Tax Law 2025: What Changed and How It Affects Your Taxes - Kiplinger",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5lMWNMMWpEVkt4bFBZdUZCNDNUOWg3UndTbnZzOElhN3hxS3B6UXEtUktIb2FLa3daSUxlNGE5QWRpcFlBZ1Nwc3pINERwSEd0cEZsSWpyaUZadnp4cHZRQkVVd0M?oc=5",
-          "source": "Kiplinger",
-          "publishedAt": "2026-11-13T08:00:00+00:00",
-          "phase": "monitoring"
-        },
-        {
-          "title": "Republican Megabill Trades Essential Support to Low-Income People for Skewed Tax Cuts - Center on Budget and Policy Priorities",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcmhGejlFclBFVFBOOEhLVWU4eTlrbE5wMDNta3ZqQzB4ZElpMXpsS0JjdjkzSnVSRWVCZ1NLWm1HWkhGTGx6bnJFdW9iYVlBbXBxeXNUcEFMamJ5dVBCUzJoaTZIZnZUV3ROZ3dMbS0wa0F2WFJJa3I2cnU0NVhkZmZLVUxLbktodEJWcWRHZW9QOFB5Sy0xNGVWSFNId05yT3R0SlBZOHkxZWJOYmlDWGpLdHEzbG9hX1E?oc=5",
-          "source": "Center on Budget and Policy Priorities",
-          "publishedAt": "2026-02-11T08:00:00+00:00",
-          "phase": "monitoring"
-        },
-        {
-          "title": "Virginians say Trump administration policies are making their lives more difficult - The Virginia Independent",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWWJLeDNsRWpzUHNUV1hzSTZzcFVVbUE5b3ExSUczWGZTbmhGVjM4ZkNQN1EybVdrWG1hV0VwNXA2TktqWjBzekNTR2VON2M2NVV3bGRSRFZjcVltTHJTTmVWZE9nR0pRSjR6QmoxZU8ybnh0MGFNTEp4RTRCeGIyd1hIS1YybVAyb2VjMTJXRmhWbzNUcl9RLWUxZXdHczBNRF9IT1hqNzlnMDhVTFg1SnlIc2Z3S0FuLUUw?oc=5",
-          "source": "The Virginia Independent",
-          "publishedAt": "2026-03-25T07:00:00+00:00",
-          "phase": "monitoring"
-        }
-      ],
-      "poolCategories": [
-        "数据中心基础设施",
-        "电力设备",
-        "能源与核电",
-        "半导体设备"
-      ],
-      "sourceName": "Google News RSS",
-      "sourceUrl": "https://news.google.com/rss/search?q=Trump+tax+spending+budget+manufacturing+subsidy+policy&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-12-13T17:59:50.270837+00:00",
+      "updatedAt": "2026-12-14T08:01:56.397951+00:00",
       "phaseLabel": "强硬升级",
       "pressureInteraction": "强硬升级与高压力并存，最容易出现高波动和后续政策修正。"
     }
   ],
-  "policyEventErrors": {},
+  "policyEventErrors": {
+    "fiscal": "HTTP Error 429: "
+  },
   "institutionalCrowding": {
     "status": "live",
-    "asOf": "2026-12-13T17:59:51.088362+00:00",
+    "asOf": "2026-12-14T08:01:57.043968+00:00",
     "aggregateScore": 67.2,
     "aggregateLabel": "偏高",
     "highRiskCount": 5,
@@ -1849,7 +1799,7 @@
           "epsChange30d": 0.1,
           "epsChange60d": 10.3,
           "revenueChange30d": 0.0,
-          "revenueChange60d": 30.6
+          "revenueChange60d": 30.5
         },
         "expectations": {
           "primaryPeriod": "0q",
@@ -1866,9 +1816,9 @@
             "revenue": {
               "current": 17056738549.0,
               "value30dAgo": 17055313180.0,
-              "value60dAgo": 13058084460.0,
+              "value60dAgo": 13072358150.0,
               "change30d": 0.0,
-              "change60d": 30.6,
+              "change60d": 30.5,
               "historyStatus": "ready"
             }
           },
@@ -1886,9 +1836,9 @@
               "revenue": {
                 "current": 17056738549.0,
                 "value30dAgo": 17055313180.0,
-                "value60dAgo": 13058084460.0,
+                "value60dAgo": 13072358150.0,
                 "change30d": 0.0,
-                "change60d": 30.6,
+                "change60d": 30.5,
                 "historyStatus": "ready"
               }
             },
@@ -1952,7 +1902,7 @@
           ],
           "method": "EPS修正来自Yahoo当前、30日前和60日前一致预期；收入修正由每日时点快照计算。"
         },
-        "scoreChange7d": 3.6,
+        "scoreChange7d": 3.9,
         "historyStatus": {
           "points": 65,
           "firstDate": "2026-08-04",
@@ -2902,8 +2852,8 @@
           "breakDate": "2026-10-14",
           "firstCutDate": null,
           "lagDays": null,
-          "waitingDays": 60,
-          "label": "股价已先跌60天，机构尚未下调"
+          "waitingDays": 61,
+          "label": "股价已先跌61天，机构尚未下调"
         },
         "targetEvents": [
           {
@@ -4311,7 +4261,7 @@
             "revenue": {
               "current": 61987453200.0,
               "value30dAgo": 61832643300.0,
-              "value60dAgo": 61665126930.0,
+              "value60dAgo": 61666930780.0,
               "change30d": 0.3,
               "change60d": 0.5,
               "historyStatus": "ready"
@@ -4331,7 +4281,7 @@
               "revenue": {
                 "current": 61987453200.0,
                 "value30dAgo": 61832643300.0,
-                "value60dAgo": 61665126930.0,
+                "value60dAgo": 61666930780.0,
                 "change30d": 0.3,
                 "change60d": 0.5,
                 "historyStatus": "ready"
@@ -4397,7 +4347,7 @@
           ],
           "method": "EPS修正来自Yahoo当前、30日前和60日前一致预期；收入修正由每日时点快照计算。"
         },
-        "scoreChange7d": -1.7,
+        "scoreChange7d": -3.8,
         "historyStatus": {
           "points": 65,
           "firstDate": "2026-08-04",
@@ -9218,7 +9168,7 @@
             "revenue": {
               "current": 38797154780.0,
               "value30dAgo": 34906205760.0,
-              "value60dAgo": 34888468920.0,
+              "value60dAgo": 34893968920.0,
               "change30d": 11.1,
               "change60d": 11.2,
               "historyStatus": "ready"
@@ -9238,7 +9188,7 @@
               "revenue": {
                 "current": 38797154780.0,
                 "value30dAgo": 34906205760.0,
-                "value60dAgo": 34888468920.0,
+                "value60dAgo": 34893968920.0,
                 "change30d": 11.1,
                 "change60d": 11.2,
                 "historyStatus": "ready"
@@ -9304,7 +9254,7 @@
           ],
           "method": "EPS修正来自Yahoo当前、30日前和60日前一致预期；收入修正由每日时点快照计算。"
         },
-        "scoreChange7d": -14.9,
+        "scoreChange7d": -15.6,
         "historyStatus": {
           "points": 65,
           "firstDate": "2026-08-04",
@@ -10274,8 +10224,8 @@
           "breakDate": "2026-10-14",
           "firstCutDate": null,
           "lagDays": null,
-          "waitingDays": 60,
-          "label": "股价已先跌60天，机构尚未下调"
+          "waitingDays": 61,
+          "label": "股价已先跌61天，机构尚未下调"
         },
         "targetEvents": [
           {
@@ -14985,7 +14935,9 @@
       "sourceUrl": "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting"
     }
   ],
-  "errors": {},
+  "errors": {
+    "event_fiscal": "HTTP Error 429: "
+  },
   "method": {
     "weights": "民调25% / 标普20% / 美债15% / MOVE15% / VIX15% / CPI Nowcast10%",
     "marketRefresh": "5分钟缓存，跟随最近交易时点",
