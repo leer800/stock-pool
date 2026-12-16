@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updatedAt": "2026-12-16T04:18:02.318503+00:00",
+  "updatedAt": "2026-12-16T19:26:04.167204+00:00",
   "benchmark": "SOXX",
   "snapshots": [
     {
@@ -5615,13 +5615,13 @@
     },
     {
       "date": "2026-12-16",
-      "asOf": "2026-12-16T04:18:02.316809+00:00",
+      "asOf": "2026-12-16T19:26:04.165933+00:00",
       "rows": [
         {
           "ticker": "AMD",
-          "score": 81.3,
+          "score": 78.2,
           "zone": "distribution_risk",
-          "currentPrice": 415.79,
+          "currentPrice": 453.13,
           "targetMean": 643.13,
           "targetMedian": 650.0,
           "bullishShare": 88.9,
@@ -5632,9 +5632,9 @@
         },
         {
           "ticker": "AVGO",
-          "score": 63.7,
+          "score": 61.0,
           "zone": "crowded",
-          "currentPrice": 349.95,
+          "currentPrice": 362.71,
           "targetMean": 502.07,
           "targetMedian": 490.0,
           "bullishShare": 94.0,
@@ -5647,7 +5647,7 @@
           "ticker": "MRVL",
           "score": 69.4,
           "zone": "crowded",
-          "currentPrice": 149.16,
+          "currentPrice": 158.42,
           "targetMean": 254.86,
           "targetMedian": 250.0,
           "bullishShare": 88.1,
@@ -5658,9 +5658,9 @@
         },
         {
           "ticker": "MU",
-          "score": 76.6,
-          "zone": "distribution_risk",
-          "currentPrice": 743.26,
+          "score": 73.8,
+          "zone": "crowded",
+          "currentPrice": 801.19,
           "targetMean": 1394.58,
           "targetMedian": 1500.0,
           "bullishShare": 89.6,
@@ -5673,7 +5673,7 @@
           "ticker": "NVDA",
           "score": 52.1,
           "zone": "watch",
-          "currentPrice": 119.22,
+          "currentPrice": 122.1,
           "targetMean": 232.07,
           "targetMedian": 230.0,
           "bullishShare": 78.5,
@@ -5686,7 +5686,7 @@
           "ticker": "SMCI",
           "score": 61.0,
           "zone": "crowded",
-          "currentPrice": 21.09,
+          "currentPrice": 22.93,
           "targetMean": 43.6,
           "targetMedian": 45.0,
           "bullishShare": 22.2,
