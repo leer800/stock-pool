@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-16T21:49:52.802590+00:00",
+  "asOf": "2026-12-17T02:32:30.351050+00:00",
   "version": "0.4-expectations-event-history",
   "status": "live",
   "cacheSeconds": 300,
@@ -199,18 +199,18 @@
       "name": "关税与贸易",
       "phase": "escalation",
       "phaseCounts": {
-        "escalation": 5,
-        "softening": 2,
+        "escalation": 6,
+        "softening": 1,
         "execution": 0,
         "monitoring": 1
       },
       "items": [
         {
-          "title": "India, US finalise interim trade deal: what's in it for both sides? - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYTdaaUxLZ2tGbTh0VWotb0lweEpJSEFiSFpsZlNZT3FVNmFpSmZlbkJuNUR1WjZtUzgwemYtd3JydmxBYTZ1aWJ5SlJHa3JnQWRGLTBXa09tQ3FzUVU0YzZFaTRXVTFyRnR6TTdJNmpMaE03Q0tPdC1fTkEtd0F1dWdaMnMzR2ZBS0t4TC1xWmItdE12b0ZORGRwMjZtNFZLX2g5cTZ5WG9oT0VOTUc1NnlDcw?oc=5",
-          "source": "Reuters",
-          "publishedAt": "2026-12-15T13:01:32+00:00",
-          "phase": "softening"
+          "title": "India and the US ink an interim trade deal in a bid to repair ties strained by Trump’s tariffs - AP News",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSVlfelRuc3hxa1pGeGtLMFdNX2RXT3pYOThKcGVLSmYwMzBqRTNnazdXWmVJdmc4bGU2UWZLV210UG1kbmlQZ21WR3N0VjNqS2I3ZFk2TVdkS3BfdC1Ua0pBaml5X1VQalZqYnY3OWpGczVnVkRaQjN2Q0x5Zy1IcmowYmVuVl9FeXppTXBtRTRwUXNtZUJacTA0cTU0Z012QjR5dWFzTGhwZw?oc=5",
+          "source": "AP News",
+          "publishedAt": "2026-12-15T08:52:00+00:00",
+          "phase": "escalation"
         },
         {
           "title": "Exclusive: Trump’s tariff changes delayed overseas ballots, disenfranchised voters - Democracy Docket",
@@ -227,10 +227,10 @@
           "phase": "escalation"
         },
         {
-          "title": "India and the US ink an interim trade deal in a bid to repair ties strained by Trump’s tariffs - AP News",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSVlfelRuc3hxa1pGeGtLMFdNX2RXT3pYOThKcGVLSmYwMzBqRTNnazdXWmVJdmc4bGU2UWZLV210UG1kbmlQZ21WR3N0VjNqS2I3ZFk2TVdkS3BfdC1Ua0pBaml5X1VQalZqYnY3OWpGczVnVkRaQjN2Q0x5Zy1IcmowYmVuVl9FeXppTXBtRTRwUXNtZUJacTA0cTU0Z012QjR5dWFzTGhwZw?oc=5",
-          "source": "AP News",
-          "publishedAt": "2026-12-15T08:52:00+00:00",
+          "title": "Vietnam and India dodge 35% and 25% Trump tariffs by pledging billions for Boeing jets, U.S. chips, and defense gear - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQV1Y1TWFSSUdSbFY2UTdmTTZ5VHpHOWVDandoZWFGN0RnVkhYY1ljTFg0MTZ3RWVlLU1XcHRhQktONW91V0d0V0pkQXdIQllOWEE0SFM0N1RscHltalFzalhmRF83djNWcUM1X3N1UmJWRFNUQ2hVQVNqYXhFck9IX0lsejBtUTNCVjFPWHRPMGZQQzNK?oc=5",
+          "source": "Yahoo Finance",
+          "publishedAt": "2026-12-15T13:35:37+00:00",
           "phase": "escalation"
         }
       ],
@@ -242,7 +242,7 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+tariffs+trade+exemption+delay+deal&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-12-16T21:49:52.212564+00:00",
+      "updatedAt": "2026-12-17T02:32:26.614289+00:00",
       "phaseLabel": "强硬升级",
       "pressureInteraction": "强硬升级与高压力并存，最容易出现高波动和后续政策修正。"
     },
@@ -258,24 +258,17 @@
       },
       "items": [
         {
+          "title": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY194WGZXYklnU2dUekwzNWZhSHc2RlN5cFdHbXYxOTcwMFNJR0RDbnBSSkd0dXpmdnIyZWcza1A4MEFSRmxjdHFqNWItSFhMQ2phZFNKNXg3ZGhKZTlSeGRVN2tYT3REU3JtUUJMUFVzVDk0Zy16WU8yUHJ3ZElPQkM2Y01sQXp6RnhlWVVObzR3eWpGYkR3Y2NNLWQ?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2026-12-17T00:15:25+00:00",
+          "phase": "monitoring"
+        },
+        {
           "title": "NVDA, AVGO, MU, AMD Jump Overnight: China Reportedly Says Trump Is Open To More Chip Exports — Nvidia Misses BofA’s Top 5 For 2027 - Yahoo Finance",
           "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTnNkVGpmZUhmNEpBNFluZC1DdUx3MjRHR3doYjdDX1g1dEc5NDR5R3l3alpPek5VbWJBNUZvN3M1MzlsOHd3QWtreVJ5UHBBN0ZNa2k2a1NLV3haWHdtMVBETmtqSFFDQlFOaHEwRFRzOUNHY0d1ZEpsZTI4LWZmVEhZNFJOdDhuaUw0Nl9Ydw?oc=5",
           "source": "Yahoo Finance",
           "publishedAt": "2026-12-16T07:44:00+00:00",
-          "phase": "monitoring"
-        },
-        {
-          "title": "How China Obtained Export-Controlled AI Chips—and How to Stop It - Council on Foreign Relations",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcGl1X1dybFVOSTBQQ21SY0NQbXp3MjhYY0JVcmpuRTlQUkkyY2doQ2FuOUdMOXA5elNrelNGOURNYnNGQVhjbmY0VTBBNl9ERV9VZE01SGtaeTNQcTlUWngyVDZrZnp2LWxNajhmek8tV0FsQkkxMFRjNFg4VTc1b1JhcEwyNjA2emdGeHU2bkZiWllobnJtMDhaVGRPcHJka01zWVNzX3ZoM0Y4RGhZa2p2Nkx1Zm8?oc=5",
-          "source": "Council on Foreign Relations",
-          "publishedAt": "2026-12-16T18:00:58+00:00",
-          "phase": "monitoring"
-        },
-        {
-          "title": "Trump’s Chip Offer to Xi Sets Up New Clash with Congress - Newsweek",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWWM1LU1rd20xMkIwR1M2TTlvenMzbFZ2ZlNMSko2RmE1blh0eUxDSU5uZnlUQVRYZVVyZmp4bEptUVpIeXhyVEtHXzZiX1JQSGo5UFFDa2pfeS1qY0FMRjdGazJKN3FLY05FS1lkRHUzMmxGYXBWNlBFNDUzQVROZDZEWURNNmpZSWNsdW5QVUdXOWs?oc=5",
-          "source": "Newsweek",
-          "publishedAt": "2026-12-16T15:06:00+00:00",
           "phase": "monitoring"
         },
         {
@@ -284,6 +277,13 @@
           "source": "Investopedia",
           "publishedAt": "2026-12-16T21:13:25+00:00",
           "phase": "softening"
+        },
+        {
+          "title": "US Policy on Chip Exports, Taiwan Unchanged, Official Says - Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRDdsc1NTNS0wOF83WTNZQlpteDNLQldWdWFtZ2thclR0THhRbFZ6VWowaTdXTGpfckctRkU1eHpOcDhQbmdkNVBoUUtMOThuOWI3dk5oaEhuc1M4NmhZckJKdEdrZzhsWWc0aHluQzFITDlaTTNwM0dlT1ZzMm9MWU4wRGVNSW5yUlZiT0tuZFVkcWlnTEsyOUFiNkF2c3ltTzZwMC1lVnFsM00?oc=5",
+          "source": "Bloomberg",
+          "publishedAt": "2026-12-17T00:54:00+00:00",
+          "phase": "monitoring"
         }
       ],
       "poolCategories": [
@@ -294,7 +294,7 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+semiconductor+AI+export+controls+sanctions+waiver&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-12-16T21:49:51.903677+00:00",
+      "updatedAt": "2026-12-17T02:32:26.448385+00:00",
       "phaseLabel": "软化/谈判",
       "pressureInteraction": "已出现软化措辞，需等待延期、豁免或正式协议确认。"
     },
@@ -324,18 +324,18 @@
           "phase": "softening"
         },
         {
-          "title": "Trump rejects Iran’s seven-day ceasefire plan, sees renewed bombing after midterms - Ynetnews",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA1bTVYeG5NdnkzdVBkcmtIdkdrbzlMN3hwV2t3NktqVENxUDV5anZEd3p2WEhZcmt0dEJLTlFlcUUwLXJoT0ZLallSaWpZOTUxQkdteFpB?oc=5",
-          "source": "Ynetnews",
-          "publishedAt": "2026-09-25T07:00:00+00:00",
-          "phase": "softening"
-        },
-        {
           "title": "Trump threatens more strikes on Iran as Tehran warns of 'fearless' response - BBC",
           "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FVXdyTnl5aUpzSmVjVzl6ZzB4bGxFSmhxaEhGQ2xCdl84M0hZYkxqdGFUcmlUTV93TUJFejllckdnVFNUVFREcnlIX3duNGgwN0VUVHE1RlhKQQ?oc=5",
           "source": "BBC",
           "publishedAt": "2026-07-08T07:00:00+00:00",
           "phase": "escalation"
+        },
+        {
+          "title": "Trump rejects Iran’s seven-day ceasefire plan, sees renewed bombing after midterms - Ynetnews",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA1bTVYeG5NdnkzdVBkcmtIdkdrbzlMN3hwV2t3NktqVENxUDV5anZEd3p2WEhZcmt0dEJLTlFlcUUwLXJoT0ZLallSaWpZOTUxQkdteFpB?oc=5",
+          "source": "Ynetnews",
+          "publishedAt": "2026-09-25T07:00:00+00:00",
+          "phase": "softening"
         }
       ],
       "poolCategories": [
@@ -346,7 +346,7 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+military+strike+ceasefire+talks+sanctions&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-12-16T21:49:52.017356+00:00",
+      "updatedAt": "2026-12-17T02:32:26.502834+00:00",
       "phaseLabel": "强硬升级",
       "pressureInteraction": "强硬升级与高压力并存，最容易出现高波动和后续政策修正。"
     },
@@ -398,7 +398,7 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+tax+spending+budget+manufacturing+subsidy+policy&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-12-16T21:49:52.171236+00:00",
+      "updatedAt": "2026-12-17T02:32:26.622751+00:00",
       "phaseLabel": "强硬升级",
       "pressureInteraction": "强硬升级与高压力并存，最容易出现高波动和后续政策修正。"
     }
@@ -406,7 +406,7 @@
   "policyEventErrors": {},
   "institutionalCrowding": {
     "status": "live",
-    "asOf": "2026-12-16T21:49:52.801246+00:00",
+    "asOf": "2026-12-17T02:32:30.349176+00:00",
     "aggregateScore": 66.0,
     "aggregateLabel": "偏高",
     "highRiskCount": 5,
@@ -1821,7 +1821,7 @@
             "price": 454.45,
             "priceIndex": 99.96,
             "sectorIndex": 83.53,
-            "volume": 29727769
+            "volume": 30110600
           }
         ],
         "score": 78.1,
@@ -1865,7 +1865,7 @@
             },
             "revenue": {
               "current": 17056738549.0,
-              "value30dAgo": 17055313180.0,
+              "value30dAgo": 17055205070.0,
               "value60dAgo": 13072358150.0,
               "change30d": 0.0,
               "change60d": 30.5,
@@ -1885,7 +1885,7 @@
               },
               "revenue": {
                 "current": 17056738549.0,
-                "value30dAgo": 17055313180.0,
+                "value30dAgo": 17055205070.0,
                 "value60dAgo": 13072358150.0,
                 "change30d": 0.0,
                 "change60d": 30.5,
@@ -1952,7 +1952,7 @@
           ],
           "method": "EPS修正来自Yahoo当前、30日前和60日前一致预期；收入修正由每日时点快照计算。"
         },
-        "scoreChange7d": -1.8,
+        "scoreChange7d": -1.9,
         "historyStatus": {
           "points": 67,
           "firstDate": "2026-08-04",
@@ -2930,8 +2930,8 @@
           "breakDate": "2026-10-14",
           "firstCutDate": null,
           "lagDays": null,
-          "waitingDays": 63,
-          "label": "股价已先跌63天，机构尚未下调"
+          "waitingDays": 64,
+          "label": "股价已先跌64天，机构尚未下调"
         },
         "targetEvents": [
           {
@@ -4294,7 +4294,7 @@
             "price": 801.79,
             "priceIndex": 97.72,
             "sectorIndex": 83.53,
-            "volume": 42042605
+            "volume": 42821100
           }
         ],
         "score": 73.8,
@@ -4425,7 +4425,7 @@
           ],
           "method": "EPS修正来自Yahoo当前、30日前和60日前一致预期；收入修正由每日时点快照计算。"
         },
-        "scoreChange7d": -6.7,
+        "scoreChange7d": -3.2,
         "historyStatus": {
           "points": 67,
           "firstDate": "2026-08-04",
@@ -6786,7 +6786,7 @@
             "price": 159.15,
             "priceIndex": 91.22,
             "sectorIndex": 83.53,
-            "volume": 23709238
+            "volume": 23850600
           }
         ],
         "score": 69.4,
@@ -9259,7 +9259,7 @@
             "price": 360.68,
             "priceIndex": 94.69,
             "sectorIndex": 83.53,
-            "volume": 35962074
+            "volume": 37713200
           }
         ],
         "score": 61.7,
@@ -9389,7 +9389,7 @@
           ],
           "method": "EPS修正来自Yahoo当前、30日前和60日前一致预期；收入修正由每日时点快照计算。"
         },
-        "scoreChange7d": -21.1,
+        "scoreChange7d": -18.7,
         "historyStatus": {
           "points": 67,
           "firstDate": "2026-08-04",
@@ -10387,8 +10387,8 @@
           "breakDate": "2026-10-14",
           "firstCutDate": null,
           "lagDays": null,
-          "waitingDays": 63,
-          "label": "股价已先跌63天，机构尚未下调"
+          "waitingDays": 64,
+          "label": "股价已先跌64天，机构尚未下调"
         },
         "targetEvents": [
           {
@@ -11410,7 +11410,7 @@
             "price": 23.04,
             "priceIndex": 80.98,
             "sectorIndex": 83.53,
-            "volume": 32781008
+            "volume": 32984900
           }
         ],
         "score": 61.0,
@@ -13902,7 +13902,7 @@
             "price": 123.28,
             "priceIndex": 62.58,
             "sectorIndex": 83.53,
-            "volume": 303681243
+            "volume": 309337100
           }
         ],
         "score": 52.1,
@@ -13944,7 +13944,7 @@
             },
             "revenue": {
               "current": 130265250480.0,
-              "value30dAgo": 108731903900.0,
+              "value30dAgo": 108710527430.0,
               "value60dAgo": 108976837760.0,
               "change30d": 19.8,
               "change60d": 19.5,
@@ -13964,7 +13964,7 @@
               },
               "revenue": {
                 "current": 130265250480.0,
-                "value30dAgo": 108731903900.0,
+                "value30dAgo": 108710527430.0,
                 "value60dAgo": 108976837760.0,
                 "change30d": 19.8,
                 "change60d": 19.5,
