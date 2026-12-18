@@ -1,13 +1,13 @@
 {
-  "asOf": "2026-12-18T00:47:11.952476+00:00",
+  "asOf": "2026-12-18T06:45:11.776527+00:00",
   "version": "0.4-expectations-event-history",
   "status": "live",
   "cacheSeconds": 300,
   "summary": "压力处于高位，重点观察政策是否出现延期、豁免或谈判措辞软化。",
   "index": {
-    "value": 62.6,
+    "value": 62.5,
     "zone": "high_pressure",
-    "change5d": -21.9
+    "change5d": -22.0
   },
   "drivers": [
     {
@@ -30,7 +30,7 @@
       "id": "ust10y",
       "name": "10年期美债",
       "weight": 0.15,
-      "pressureScore": 76.3,
+      "pressureScore": 76.0,
       "value": "4.971%",
       "changeLabel": "近5日 +4bp",
       "direction": "收益率上升增加压力",
@@ -121,7 +121,7 @@
     {
       "id": "rates",
       "name": "利率与财政约束",
-      "score": 76.3,
+      "score": 76.0,
       "components": [
         "10年期美债"
       ],
@@ -220,17 +220,17 @@
           "phase": "escalation"
         },
         {
-          "title": "Trump’s ambassador for Canada issues warning about tariff threats - CTV News",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMTAtakNBeHNWVFBrQVB6clZ0WTktRVFYTFVINWNtclkwcE5TcjRMX2hVNWJfdHpCcjBfd1JPMlRrRHNvOXgyZ0daUm5CbklmZS1UV1F0d0c5NXN3WGNkSjVBV04yd2MzVjFueVpHYzBKZEtmSUE2LVYyMk15c0xzZjNIRzNKdzYwRDRmTWJaNmZMZnoyZVJMWjhoNmlreklTMzlzb043NFM4bXR1U29RbzJUdm5hNnBTcUJqdUdHeG1ZNExMV2lwVmdxc0ZYc3M?oc=5",
-          "source": "CTV News",
-          "publishedAt": "2026-12-17T16:20:02+00:00",
+          "title": "'No Tariff, $600 Billion Pledge': Trump's Inflated Claims On India Trade Deal - NDTV",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcW9FT0NTUmFacDBUdnQ4elkyR09JWmxWU3lYS0wxNXpLekh3Y204dFlOQjNteG1Zb0ZTdGh6cGxHSklwMFg3UHl3SUxKQ2ZmZUp4eTNnRWhidGp6MTBxd0tsSzBlYVA0al9OcnVJaVRGeHJ4QVZoZWowa24tMVhPb0tKNlpneVlnVXBGU3ZHYzBvTjdLNGNPdjFtczFTaWdTX3R4RFRoc3NsMTNObWVfUjNR0gG6AUFVX3lxTFBqdE00bkREUVBEVGY0bURGT2Z1OVhvbktuY2QtTnBYakF2VzVjbjdpdzBSSTFIeDNuMmZUckI3RnpFdk9TOUpSZWxzRUpfX0FfYjBRc1BuTk84eG5aSV9waTZEeXVEZmU4d016SGpBNUk4SkFsaGVmN3lRRGFZM29qVHZWT0JCU09jdTJicUlpUGc5azRqSXFqWmFZbFgzYzAxQy1hRDM3Wkpvamh1aXhXUVJ1dWpYV3hXZw?oc=5",
+          "source": "NDTV",
+          "publishedAt": "2026-12-18T02:54:52+00:00",
           "phase": "escalation"
         },
         {
-          "title": "Trump could delay 50% tariffs on Canadian vehicles, US ambassador says - Pioneer Press",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBvSmwtM01KWEhtb09UMGxmM1dxTTZrVjdVOUxHWlIxZXdaT3V6bGRBb3BHc2hwTzhWTjFXZEFXZWRnUWVSM2NoYl9ZMHlWdGdVcHF5eHdQdkFhaXE1cVhXUWVMa2l6d2FVQ1E1WXBRVkZsal9RaXJld2N3?oc=5",
-          "source": "Pioneer Press",
-          "publishedAt": "2026-12-17T20:40:24+00:00",
+          "title": "President Trump could delay 50% tariffs on Canadian vehicles, US ambassador says - Chicago Tribune",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9pblhlRVdlS2lxcjRLUTFrT2hudUNHR2NpZWltNGpaSjJoY19aUFVHeFM0X1dDU2Q5Tk9LSTMyWlQ3UW1laHNweVBuRkFjYmJsTFZYRVlldEZmOXVsbmE5Z25HaldFLWdXc3ZTZUdMeG8zWG9ha3E0SlFrUmJGUQ?oc=5",
+          "source": "Chicago Tribune",
+          "publishedAt": "2026-12-18T00:05:22+00:00",
           "phase": "escalation"
         }
       ],
@@ -242,7 +242,7 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+tariffs+trade+exemption+delay+deal&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-12-18T00:47:10.470712+00:00",
+      "updatedAt": "2026-12-18T06:45:11.040331+00:00",
       "phaseLabel": "强硬升级",
       "pressureInteraction": "强硬升级与高压力并存，最容易出现高波动和后续政策修正。"
     },
@@ -261,14 +261,7 @@
           "title": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain - Reuters",
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY194WGZXYklnU2dUekwzNWZhSHc2RlN5cFdHbXYxOTcwMFNJR0RDbnBSSkd0dXpmdnIyZWcza1A4MEFSRmxjdHFqNWItSFhMQ2phZFNKNXg3ZGhKZTlSeGRVN2tYT3REU3JtUUJMUFVzVDk0Zy16WU8yUHJ3ZElPQkM2Y01sQXp6RnhlWVVObzR3eWpGYkR3Y2NNLWQ?oc=5",
           "source": "Reuters",
-          "publishedAt": "2026-12-17T07:23:06+00:00",
-          "phase": "monitoring"
-        },
-        {
-          "title": "US Policy on Chip Exports, Taiwan Unchanged, Official Says - Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRDdsc1NTNS0wOF83WTNZQlpteDNLQldWdWFtZ2thclR0THhRbFZ6VWowaTdXTGpfckctRkU1eHpOcDhQbmdkNVBoUUtMOThuOWI3dk5oaEhuc1M4NmhZckJKdEdrZzhsWWc0aHluQzFITDlaTTNwM0dlT1ZzMm9MWU4wRGVNSW5yUlZiT0tuZFVkcWlnTEsyOUFiNkF2c3ltTzZwMC1lVnFsM00?oc=5",
-          "source": "Bloomberg.com",
-          "publishedAt": "2026-12-17T00:54:00+00:00",
+          "publishedAt": "2026-12-16T21:20:00+00:00",
           "phase": "monitoring"
         },
         {
@@ -284,6 +277,13 @@
           "source": "Semafor",
           "publishedAt": "2026-12-16T10:15:00+00:00",
           "phase": "monitoring"
+        },
+        {
+          "title": "Trump’s Chip Offer to Xi Sets Up New Clash with Congress - Newsweek",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWWM1LU1rd20xMkIwR1M2TTlvenMzbFZ2ZlNMSko2RmE1blh0eUxDSU5uZnlUQVRYZVVyZmp4bEptUVpIeXhyVEtHXzZiX1JQSGo5UFFDa2pfeS1qY0FMRjdGazJKN3FLY05FS1lkRHUzMmxGYXBWNlBFNDUzQVROZDZEWURNNmpZSWNsdW5QVUdXOWs?oc=5",
+          "source": "Newsweek",
+          "publishedAt": "2026-12-16T15:06:00+00:00",
+          "phase": "monitoring"
         }
       ],
       "poolCategories": [
@@ -294,7 +294,7 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+semiconductor+AI+export+controls+sanctions+waiver&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-12-18T00:47:10.472730+00:00",
+      "updatedAt": "2026-12-18T06:45:10.764827+00:00",
       "phaseLabel": "强硬升级",
       "pressureInteraction": "强硬升级与高压力并存，最容易出现高波动和后续政策修正。"
     },
@@ -346,7 +346,7 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+military+strike+ceasefire+talks+sanctions&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-12-18T00:47:10.414406+00:00",
+      "updatedAt": "2026-12-18T06:45:10.878041+00:00",
       "phaseLabel": "强硬升级",
       "pressureInteraction": "强硬升级与高压力并存，最容易出现高波动和后续政策修正。"
     },
@@ -398,7 +398,7 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+tax+spending+budget+manufacturing+subsidy+policy&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-12-18T00:47:10.758431+00:00",
+      "updatedAt": "2026-12-18T06:45:10.823250+00:00",
       "phaseLabel": "强硬升级",
       "pressureInteraction": "强硬升级与高压力并存，最容易出现高波动和后续政策修正。"
     }
@@ -406,7 +406,7 @@
   "policyEventErrors": {},
   "institutionalCrowding": {
     "status": "live",
-    "asOf": "2026-12-18T00:47:11.950688+00:00",
+    "asOf": "2026-12-18T06:45:11.774835+00:00",
     "aggregateScore": 62.0,
     "aggregateLabel": "偏高",
     "highRiskCount": 4,
@@ -1803,7 +1803,7 @@
             "price": 859.81,
             "priceIndex": 116.35,
             "sectorIndex": 95.99,
-            "volume": 48325541
+            "volume": 50559100
           }
         ],
         "score": 71.0,
@@ -4305,10 +4305,10 @@
           },
           {
             "date": "2026-12-17",
-            "price": 176.68,
+            "price": 176.69,
             "priceIndex": 108.13,
             "sectorIndex": 95.99,
-            "volume": 32305975
+            "volume": 32794500
           }
         ],
         "score": 68.5,
@@ -6814,7 +6814,7 @@
             "price": 507.18,
             "priceIndex": 118.07,
             "sectorIndex": 95.99,
-            "volume": 30957873
+            "volume": 31193000
           }
         ],
         "score": 65.7,
@@ -8979,7 +8979,7 @@
             "price": 25.44,
             "priceIndex": 98.99,
             "sectorIndex": 95.99,
-            "volume": 35852245
+            "volume": 35986300
           }
         ],
         "score": 61.0,
@@ -11466,7 +11466,7 @@
             "price": 389.05,
             "priceIndex": 105.06,
             "sectorIndex": 95.99,
-            "volume": 41039347
+            "volume": 42499900
           }
         ],
         "score": 53.7,
@@ -13971,7 +13971,7 @@
             "price": 137.77,
             "priceIndex": 72.51,
             "sectorIndex": 95.99,
-            "volume": 382040245
+            "volume": 386340900
           }
         ],
         "score": 52.1,
