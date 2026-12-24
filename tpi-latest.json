@@ -1,13 +1,13 @@
 {
-  "asOf": "2026-12-24T03:26:40.879872+00:00",
+  "asOf": "2026-12-24T11:40:47.031509+00:00",
   "version": "0.4-expectations-event-history",
   "status": "live",
   "cacheSeconds": 300,
   "summary": "压力尚未进入高位，政策转向仍缺少足够的市场与政治约束。",
   "index": {
-    "value": 54.6,
+    "value": 54.7,
     "zone": "neutral",
-    "change5d": -28.7
+    "change5d": -28.6
   },
   "drivers": [
     {
@@ -46,7 +46,7 @@
       "id": "move",
       "name": "债券波动率",
       "weight": 0.15,
-      "pressureScore": 64.9,
+      "pressureScore": 64.5,
       "value": "85.05",
       "changeLabel": "近5日 -1.51",
       "direction": "指数上升增加压力",
@@ -78,12 +78,12 @@
       "id": "vix",
       "name": "股市恐慌",
       "weight": 0.15,
-      "pressureScore": 21.9,
-      "value": "15.68",
-      "changeLabel": "近5日 -8.09",
+      "pressureScore": 22.8,
+      "value": "15.59",
+      "changeLabel": "近5日 -4.79",
       "direction": "指数上升增加压力",
       "interpretation": "波动率抬升意味着政策冲击更难被市场消化。",
-      "updatedAt": "2026-12-23T21:15:01+00:00",
+      "updatedAt": "2026-12-24T11:25:31+00:00",
       "freshness": "live",
       "freshnessLabel": "最新交易时点",
       "sourceName": "Yahoo Finance 市场数据",
@@ -131,7 +131,7 @@
     {
       "id": "market",
       "name": "市场与波动压力",
-      "score": 29.2,
+      "score": 29.4,
       "components": [
         "MOVE",
         "标普500",
@@ -199,10 +199,10 @@
       "name": "关税与贸易",
       "phase": "escalation",
       "phaseCounts": {
-        "escalation": 7,
+        "escalation": 6,
         "softening": 1,
         "execution": 0,
-        "monitoring": 0
+        "monitoring": 1
       },
       "items": [
         {
@@ -242,7 +242,7 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+tariffs+trade+exemption+delay+deal&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-12-24T03:26:40.326312+00:00",
+      "updatedAt": "2026-12-24T11:40:46.316335+00:00",
       "phaseLabel": "强硬升级",
       "pressureInteraction": "政策仍有推进空间，不能只因市场回撤就预判软化。"
     },
@@ -265,24 +265,24 @@
           "phase": "monitoring"
         },
         {
-          "title": "Exclusive | Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War, Drive Stock Prices Down - WSJ",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUVhGQ0trY05yMXh0d3lLUUJZSGZIa25HWlloUXBQWlNBZmJIcWh2WFBMZlFwZzV2cjlpTzhaMEVFRndFdkxFTEZDSFZJbk9Zekg2SEIyR3NuVktOVnBrWVFSZzB3bVBYaW9Wa3ZfbnQxZ21qZHN0WXVUOFltNDlGdDVHVURoQzhfTlZlaDVjY0ZmM1pBak5vSDBMMldUSnZ3Qk9weU9mM3ZWVjNxV3c?oc=5",
-          "source": "WSJ",
-          "publishedAt": "2026-12-23T12:58:00+00:00",
-          "phase": "escalation"
-        },
-        {
           "title": "House Unanimously Votes to Tighten Chip Export Restrictions - The New York Times",
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE42UnZCbTNOeW5WdkpxN1JpM2RiT3B3MnIxazFHZjhnVFNYc2xjYWlkd2I4eTNRSTY2eDNhM0lOdjVUZ0w2ak1zUzhIV094U1hzU2NsX2k2QzlfWXp3eTBjNVBOMVlLMXIxLVdjLU9sOHJxdldfb0Y5Y3VjdllJUQ?oc=5",
           "source": "The New York Times",
-          "publishedAt": "2026-12-23T16:19:00+00:00",
+          "publishedAt": "2026-12-24T07:12:05+00:00",
           "phase": "escalation"
         },
         {
-          "title": "US House approves broad chips export-control legislation, sends bill to Trump - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVzhFcjJmc2tHUzBQMFlTbWhvUHlWbC1KVzJNYURTRGNBNUd6dEtKd1hSTHlzLVA4b1lsZU41d1ZMcWplX0Y0M1VNOHVROV82NG51MVo2aWlsNmgxUEFobzhUeno3M2tZUjRRZUxRQlg1OEUxZFBkZzh3YzM1NlMwcGJEby16Tk9PSmNvbnBXbnU0c29JbVB4OWI5bmlqQQ?oc=5",
+          "title": "Trump leaves open whether he’ll sign AI chip export control bill - CNBC",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZURTZjVOZkdjZEJuclg3N3hlYzg3VlBrMVAzdEx6X3UzRi14VDlOUVVncThLZ0xYakl4eXpDbE1nWTF3U1dFUWN6d3ZicHNFZ09mSG9jVEJHa2k2TzdxcEY3S3RDdXJwUnlNVmhCUkxwMVlwNi1aUzBZeWczNFhaQjlrWVF5UXRwZWdmRdIBkgFBVV95cUxQalBOWUV1M09jWXc2cTR0VzZzb0liYVFQVE9iN1JJMC1hV0VUZVZRUHA0ZUZlVjRwcldfQ0REcWUyQ2pFX3JlUHFoc0JKZXVucGYyazd5QTh5TzcxdEpwanRuYWpqTDU3YjAxWmxHU3BGQk1sM0VPczEtYU43VmNFVVFmZzc4VVZlWW9ILUgtenZzdw?oc=5",
+          "source": "CNBC",
+          "publishedAt": "2026-12-22T22:15:00+00:00",
+          "phase": "monitoring"
+        },
+        {
+          "title": "Trump says, 'We'll see' when asked if he will sign AI chips export control bill - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY3hIQjZrMFhHVXZRN3JveWhFR2d0OGxwa01nTzQ1UTJWcndjdVYwbW13TC1MdzA1WDZJMzdXQ3Nub1pLYURNRU9xanFXVmNtLWU3U1o0T0tBenFucFNrUHpYM0pYTXNWYWRMMFRwVnFuRTdweHdHQklYTW1lNkloWmEyZFg4QUNIaGpxR1Y2WENyWk5tbDJGc1ZoeVRETWRnRWRqT3R1VmNIM0xFSDFQWS1VZ3FIeU9J?oc=5",
           "source": "Reuters",
-          "publishedAt": "2026-12-21T15:27:00+00:00",
+          "publishedAt": "2026-12-22T23:33:00+00:00",
           "phase": "monitoring"
         }
       ],
@@ -294,7 +294,7 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+semiconductor+AI+export+controls+sanctions+waiver&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-12-24T03:26:40.172822+00:00",
+      "updatedAt": "2026-12-24T11:40:46.214803+00:00",
       "phaseLabel": "强硬升级",
       "pressureInteraction": "政策仍有推进空间，不能只因市场回撤就预判软化。"
     },
@@ -346,28 +346,21 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+military+strike+ceasefire+talks+sanctions&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-12-24T03:26:40.143899+00:00",
+      "updatedAt": "2026-12-24T11:40:46.158820+00:00",
       "phaseLabel": "强硬升级",
       "pressureInteraction": "政策仍有推进空间，不能只因市场回撤就预判软化。"
     },
     {
       "id": "fiscal",
       "name": "财政、税收与产业补贴",
-      "phase": "monitoring",
+      "phase": "escalation",
       "phaseCounts": {
-        "escalation": 0,
+        "escalation": 1,
         "softening": 0,
         "execution": 0,
-        "monitoring": 8
+        "monitoring": 7
       },
       "items": [
-        {
-          "title": "Would Trump’s film tax incentives actually create Hollywood jobs? - USC Price School",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1PSWRQLVNSTDBpWkM1R21Db2NPR0tpcXplcWt5cmxuRndiTDBUWWFOZmNYUWFrc3ZhMGh4bjhOclFSZUs3WGRKSS13OWg0Y0ZDME1wa0NHdzlpOEl1aW01Z2l0LWJNOFdUZ0FfUE02TEJzTFM3SUY4?oc=5",
-          "source": "USC Price School",
-          "publishedAt": "2026-09-09T07:00:00+00:00",
-          "phase": "monitoring"
-        },
         {
           "title": "Why Trump Is Throwing His Weight Behind a Hollywood Tax Credit - Time Magazine",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUE41a3lwYTE2RjR3UUYwSGplLXBHdVJLYW5QVFllSWg1OTh0UXZCNE1pcXM2Yl9NSjdONjByYTB4dzRKUFZtUElkbDQ0T3ljR0xERzl0UE9jTFNPaTdrV0xfZDlVVF9uUE9iTzZDMHlqVVlyNkpPZzRLUGplaHJZWTMwMTlDbmVHNFQ2SG5fOUhUNWdPOUlQZWN1djJSY0dm?oc=5",
@@ -376,17 +369,24 @@
           "phase": "monitoring"
         },
         {
-          "title": "Trump administration implementing school choice tax credit - ABC News - Breaking News, Latest News and Videos",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRWdBU1JxcjNtdlpsT2V4RHlPZDVadVVQS2NtbC1MRFJXWng2NVg1dmQzWnlWY3VqVE9CT1VYeUpseGc5TkxFLXc0U0FiOTkyWHZKT29Id0RmRXExUXg1ZlNjZjNuQ3BGT1pqTnN2M1lLQlRsMXRCZkFHVDVWYThqWmxobV80LVBTV210ZlNILUFXZWcyNXpya3BnODRyczV3Unl6VElvb3V3QdIBrwFBVV95cUxOUURqUW52dFdXVjRLUk5ZcHAxUUZOb0VtTHEwTVdHaEt0OEtwZHRVRnZ5ajdvN3ZXRnZtS0FsOWpDd2tTbzc5TFNHdlp6OVFaZlhUdHkxUGdONjJiM0xkVXd2TDA2NTlsY2JDalowcWZTYnZuTmNwUU9nX1ZzUThrb2gwMkRNZ1J6MEhFanhjWmpnSUhvS095Y3NlQmdIcGF0dFFfN2NPd3ZFekVJU013?oc=5",
-          "source": "ABC News - Breaking News, Latest News and Videos",
-          "publishedAt": "2026-10-01T07:00:00+00:00",
+          "title": "Trump Tax Law 2025: What Changed and How It Affects Your Taxes - Kiplinger",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5lMWNMMWpEVkt4bFBZdUZCNDNUOWg3UndTbnZzOElhN3hxS3B6UXEtUktIb2FLa3daSUxlNGE5QWRpcFlBZ1Nwc3pINERwSEd0cEZsSWpyaUZadnp4cHZRQkVVd0M?oc=5",
+          "source": "Kiplinger",
+          "publishedAt": "2026-11-13T08:00:00+00:00",
           "phase": "monitoring"
         },
         {
-          "title": "Lawmakers unveil Hollywood tax incentive proposal - Politico",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZGthbkJkYnBjZGRETmxQcXdxR0JXM3RxcWplM3dVN2N3S2s2Vmo1Ry04UjNtN0U4RXF0Y2huYXZld3o4aVlBMU5lZkR6NmtXQlhtSlZPeTItYmFxX3NCWmFfRkFSYURLNjB1SVBleThPcFJOSnRFSTFBLTVSZGplcTdIZ2xBdWZRVU51MHJBdnVrczdIb2txaWU4UWtVd2RvMTZEdA?oc=5",
-          "source": "Politico",
+          "title": "Fossil-fuel firms in line for billions in benefits after answering Trump’s donation call | US politics - The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUFNsVnMtdHZtLWlfWXZtMDZTQ1lmeFN6X2pFVjFBOXV3bXFxRFdOcE5hdkVyWnYzaG9PTWUxMHlId0oxT0l1b1Z6WFJfYzZYNEZ6X0lxczBQWjBsU1h6bm5BVnZHd3dOUmRHdGpJc19hTnh1bmhnVnZLQlJVQmw5VFlR?oc=5",
+          "source": "The Guardian",
           "publishedAt": "2026-09-24T07:00:00+00:00",
+          "phase": "monitoring"
+        },
+        {
+          "title": "Republican Megabill Trades Essential Support to Low-Income People for Skewed Tax Cuts - Center on Budget and Policy Priorities",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcmhGejlFclBFVFBOOEhLVWU4eTlrbE5wMDNta3ZqQzB4ZElpMXpsS0JjdjkzSnVSRWVCZ1NLWm1HWkhGTGx6bnJFdW9iYVlBbXBxeXNUcEFMamJ5dVBCUzJoaTZIZnZUV3ROZ3dMbS0wa0F2WFJJa3I2cnU0NVhkZmZLVUxLbktodEJWcWRHZW9QOFB5Sy0xNGVWSFNId05yT3R0SlBZOHkxZWJOYmlDWGpLdHEzbG9hX1E?oc=5",
+          "source": "Center on Budget and Policy Priorities",
+          "publishedAt": "2026-02-11T08:00:00+00:00",
           "phase": "monitoring"
         }
       ],
@@ -398,15 +398,15 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+tax+spending+budget+manufacturing+subsidy+policy&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-12-24T03:26:40.307774+00:00",
-      "phaseLabel": "持续监测",
-      "pressureInteraction": "目前以监测为主，等待明确政策文本或行动。"
+      "updatedAt": "2026-12-24T11:40:46.336081+00:00",
+      "phaseLabel": "强硬升级",
+      "pressureInteraction": "政策仍有推进空间，不能只因市场回撤就预判软化。"
     }
   ],
   "policyEventErrors": {},
   "institutionalCrowding": {
     "status": "live",
-    "asOf": "2026-12-24T03:26:40.878545+00:00",
+    "asOf": "2026-12-24T11:40:47.029731+00:00",
     "aggregateScore": 63.9,
     "aggregateLabel": "偏高",
     "highRiskCount": 4,
@@ -11740,21 +11740,21 @@
         "metrics": {
           "bullishShare": 78.5,
           "bullishShare3mAgo": 95.2,
-          "targetMean": 231.21,
+          "targetMean": 233.39,
           "targetMedian": 230.0,
           "targetLow": 135.0,
-          "targetHigh": 350.0,
-          "targetUpside": 64.2,
+          "targetHigh": 360.0,
+          "targetUpside": 65.8,
           "return5d": 14.2,
           "return20d": -9.4,
           "drawdown3m": -41.1,
           "targetRaises45d": 0,
           "targetCuts45d": 15,
-          "analystCount": 58,
+          "analystCount": 59,
           "epsChange30d": 3.8,
           "epsChange60d": 4.4,
-          "revenueChange30d": -0.4,
-          "revenueChange60d": 19.5
+          "revenueChange30d": -0.3,
+          "revenueChange60d": 19.7
         },
         "expectations": {
           "primaryPeriod": "0q",
@@ -11769,11 +11769,11 @@
               "change60d": 4.4
             },
             "revenue": {
-              "current": 130265250480.0,
+              "current": 130445035360.0,
               "value30dAgo": 130825535680.0,
               "value60dAgo": 108976833310.0,
-              "change30d": -0.4,
-              "change60d": 19.5,
+              "change30d": -0.3,
+              "change60d": 19.7,
               "historyStatus": "ready"
             }
           },
@@ -11789,11 +11789,11 @@
                 "change60d": 4.4
               },
               "revenue": {
-                "current": 130265250480.0,
+                "current": 130445035360.0,
                 "value30dAgo": 130825535680.0,
                 "value60dAgo": 108976833310.0,
-                "change30d": -0.4,
-                "change60d": 19.5,
+                "change30d": -0.3,
+                "change60d": 19.7,
                 "historyStatus": "ready"
               }
             },
@@ -11808,7 +11808,7 @@
                 "change60d": 3.1
               },
               "revenue": {
-                "current": 147278001170.0,
+                "current": 147643796010.0,
                 "value30dAgo": null,
                 "value60dAgo": null,
                 "change30d": null,
@@ -11827,7 +11827,7 @@
                 "change60d": 3.6
               },
               "revenue": {
-                "current": 423218221840.0,
+                "current": 423366603910.0,
                 "value30dAgo": null,
                 "value60dAgo": null,
                 "change30d": null,
@@ -11846,7 +11846,7 @@
                 "change60d": 4.4
               },
               "revenue": {
-                "current": 725818778320.0,
+                "current": 726856036310.0,
                 "value30dAgo": null,
                 "value60dAgo": null,
                 "change30d": null,
@@ -15574,7 +15574,7 @@
       "name": "股市恐慌",
       "freshness": "live",
       "freshnessLabel": "最新交易时点",
-      "updatedAt": "2026-12-23T21:15:01+00:00",
+      "updatedAt": "2026-12-24T11:25:31+00:00",
       "sourceName": "Yahoo Finance 市场数据",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EVIX/"
     },
