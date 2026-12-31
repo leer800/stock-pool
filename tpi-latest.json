@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-30T23:45:54.131703+00:00",
+  "asOf": "2026-12-31T06:48:29.956225+00:00",
   "version": "0.4-expectations-event-history",
   "status": "live",
   "cacheSeconds": 300,
@@ -199,10 +199,10 @@
       "name": "关税与贸易",
       "phase": "escalation",
       "phaseCounts": {
-        "escalation": 7,
+        "escalation": 6,
         "softening": 1,
         "execution": 0,
-        "monitoring": 0
+        "monitoring": 1
       },
       "items": [
         {
@@ -242,21 +242,28 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+tariffs+trade+exemption+delay+deal&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-12-30T23:45:53.201651+00:00",
+      "updatedAt": "2026-12-31T06:48:29.215346+00:00",
       "phaseLabel": "强硬升级",
       "pressureInteraction": "强硬升级与高压力并存，最容易出现高波动和后续政策修正。"
     },
     {
       "id": "technology",
       "name": "科技与出口管制",
-      "phase": "escalation",
+      "phase": "monitoring",
       "phaseCounts": {
-        "escalation": 1,
+        "escalation": 0,
         "softening": 0,
         "execution": 0,
-        "monitoring": 7
+        "monitoring": 8
       },
       "items": [
+        {
+          "title": "A new law will bar advanced AI chip sales to China starting Jan. 1. Here's what to know. - CBS News",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcW9DUjNqSG0zRWVkV1YwVlV5UTJ2bm8xS0lsOVgtNkR5ZUp4ZmxWbTAxX05MV21RNVpCeEJOQk1xU1ZWTFBlaHpfMWY0QVR6WkZIUkFNV0JHc1BUWldJWkF5LXEwZzgzOTJHTXlhX1EwZl9wQ0J2T1R1RE9IeVFyMFFBaVY?oc=5",
+          "source": "CBS News",
+          "publishedAt": "2026-12-30T21:40:00+00:00",
+          "phase": "monitoring"
+        },
         {
           "title": "Trump says he will let export control bill become law without his signature - CNBC",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5GczhCX01UeWRUam9GUUNxU1dqT0dSdDhoU1JrVlRFbVJ2ano2NjVNSTZaeWZLeDEzSkZWYXFTbncyNHpSaWpOQ0ZkbEF2bGtZajNrTTRsV1M0dzU0MkRIeHdhYVVxODFFaTlZaXRqWWtXT2ZCSkHSAXtBVV95cUxNbkVfd1dwSkVKQl9UWDVCX09xTjc5bTlZa1lLV3FJNDFHU19aS2prMTVCa1NzRS1MOUdKYTRQYkRucHFOY0RFeXpxVmNVWDYwNXhFWF92ZHlzcWlHdGoyZlJ5VkptWFdwOEVneWtDWXctZmk1dU1CQUlrNkk?oc=5",
@@ -272,16 +279,9 @@
           "phase": "monitoring"
         },
         {
-          "title": "A new law will bar advanced AI chip sales to China starting Jan. 1. Here's what to know. - CBS News",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcW9DUjNqSG0zRWVkV1YwVlV5UTJ2bm8xS0lsOVgtNkR5ZUp4ZmxWbTAxX05MV21RNVpCeEJOQk1xU1ZWTFBlaHpfMWY0QVR6WkZIUkFNV0JHc1BUWldJWkF5LXEwZzgzOTJHTXlhX1EwZl9wQ0J2T1R1RE9IeVFyMFFBaVY?oc=5",
-          "source": "CBS News",
-          "publishedAt": "2026-12-30T21:40:00+00:00",
-          "phase": "monitoring"
-        },
-        {
-          "title": "Trump to Let China Chip Curbs Become Law, Testing Trade Truce - Bloomberg",
+          "title": "Trump to Let China Chip Curbs Become Law, Testing Trade Truce - Bloomberg.com",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeDA4TGhRNGtXcEhCYjhaOEFOVUtTRXBjYTBqQk9UQlZzRjBjNWhFbjlrbWlPWDZob3NQU2tfUHlOMmgyNjZWUlczU29XclFkczNzcHAzT1V2T2hQQ1ZjejI5UmJjUkhLSGZYU05vVDhDNFpncHVZS3JKOEFnbFZtT2txS2xobTJQcU96Nm1iWEh3RlNPZVZ1VVB2TFpJZ1BCREV0S0FLUnZraG5URk5vNkZValpyUQ?oc=5",
-          "source": "Bloomberg",
+          "source": "Bloomberg.com",
           "publishedAt": "2026-12-28T21:19:43+00:00",
           "phase": "monitoring"
         }
@@ -294,17 +294,17 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+semiconductor+AI+export+controls+sanctions+waiver&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-12-30T23:45:53.043704+00:00",
-      "phaseLabel": "强硬升级",
-      "pressureInteraction": "强硬升级与高压力并存，最容易出现高波动和后续政策修正。"
+      "updatedAt": "2026-12-31T06:48:29.054437+00:00",
+      "phaseLabel": "持续监测",
+      "pressureInteraction": "目前以监测为主，等待明确政策文本或行动。"
     },
     {
       "id": "geopolitical",
       "name": "军事与地缘",
       "phase": "escalation",
       "phaseCounts": {
-        "escalation": 6,
-        "softening": 2,
+        "escalation": 5,
+        "softening": 3,
         "execution": 0,
         "monitoring": 0
       },
@@ -324,17 +324,17 @@
           "phase": "escalation"
         },
         {
-          "title": "Iran won’t bow to military action or sanctions and will retain nuclear program, country’s president tells UNGA - The Forward",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNbHRFaDA1VDQwTVpfMGhlYWtkWkdUTmVkWGtMVVpUQ3RxRkQyblJQa2w1SVp6eW44bFFwejEtQ0hZbTk5RndxS01hV2dmZGRDUTdQVzRBRHh6WU5RSHAzZDM0dUVjRm9JQ2gxeS1WY3AtakxhSXdmbW9idDVXX09mTjdSQ3ROTElyRU1aRFptY0RST21ZMi1yR3F4Q01CcUlOMVVBNmdoMTZGQ3Q1cG9oYk8ycjFzNExKaklCRzhOTzNhdlQxOHlPOUkwcGgtNXlqZDkzOVFweUpVRjFQLXNfbVln?oc=5",
-          "source": "The Forward",
-          "publishedAt": "2026-09-23T07:00:00+00:00",
-          "phase": "escalation"
-        },
-        {
           "title": "U.S. and Iran pause fighting, Trump dismisses concerns of dwindling stockpiles - CNBC",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE51SzJtbzRPcjctRkx3Z0x3aGJUdm5zaEtkNExTLXYwczlGNUNxZ2V3VTZ4Wm9BOG1JUHdpM3licHFJVWU3d1RGRlE2bFlMN1NNSEFIQ3pPaS00TmpPcVdrODNaSFlWVDBSWTRqZTRn0gFzQVVfeXFMUDNxZFJCcW1MQVBXb3JrWWxhSFVLTVBOQlhFOVl3Nm9PT2xtLURudDkydFdsaUM5RmZUWUx3S1JpUjNCZkNTLU9EVWw0MWxCRlhvNWpQRGJscFE2bmZnNVRVUUJMOFIwRnJtX25RN2EtcWJMSQ?oc=5",
           "source": "CNBC",
           "publishedAt": "2026-07-27T07:00:00+00:00",
+          "phase": "softening"
+        },
+        {
+          "title": "Trump rejects Iran’s seven-day ceasefire plan, sees renewed bombing after midterms - Ynetnews",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA1bTVYeG5NdnkzdVBkcmtIdkdrbzlMN3hwV2t3NktqVENxUDV5anZEd3p2WEhZcmt0dEJLTlFlcUUwLXJoT0ZLallSaWpZOTUxQkdteFpB?oc=5",
+          "source": "Ynetnews",
+          "publishedAt": "2026-09-25T07:00:00+00:00",
           "phase": "softening"
         }
       ],
@@ -346,7 +346,7 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+military+strike+ceasefire+talks+sanctions&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-12-30T23:45:53.087734+00:00",
+      "updatedAt": "2026-12-31T06:48:29.029895+00:00",
       "phaseLabel": "强硬升级",
       "pressureInteraction": "强硬升级与高压力并存，最容易出现高波动和后续政策修正。"
     },
@@ -398,7 +398,7 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+tax+spending+budget+manufacturing+subsidy+policy&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-12-30T23:45:53.216240+00:00",
+      "updatedAt": "2026-12-31T06:48:29.231591+00:00",
       "phaseLabel": "强硬升级",
       "pressureInteraction": "强硬升级与高压力并存，最容易出现高波动和后续政策修正。"
     }
@@ -406,7 +406,7 @@
   "policyEventErrors": {},
   "institutionalCrowding": {
     "status": "live",
-    "asOf": "2026-12-30T23:45:54.129971+00:00",
+    "asOf": "2026-12-31T06:48:29.953958+00:00",
     "aggregateScore": 58.5,
     "aggregateLabel": "中性",
     "highRiskCount": 2,
@@ -1821,7 +1821,7 @@
             "price": 157.96,
             "priceIndex": 75.74,
             "sectorIndex": 78.1,
-            "volume": 13812084
+            "volume": 13829900
           }
         ],
         "score": 71.9,
@@ -1952,7 +1952,7 @@
           ],
           "method": "EPS修正来自Yahoo当前、30日前和60日前一致预期；收入修正由每日时点快照计算。"
         },
-        "scoreChange7d": 0.2,
+        "scoreChange7d": -7.5,
         "historyStatus": {
           "points": 77,
           "firstDate": "2026-08-04",
@@ -4453,7 +4453,7 @@
             "price": 473.05,
             "priceIndex": 100.74,
             "sectorIndex": 78.1,
-            "volume": 12925713
+            "volume": 13001000
           }
         ],
         "score": 69.4,
@@ -4584,7 +4584,7 @@
           ],
           "method": "EPS修正来自Yahoo当前、30日前和60日前一致预期；收入修正由每日时点快照计算。"
         },
-        "scoreChange7d": -9.4,
+        "scoreChange7d": -6.5,
         "historyStatus": {
           "points": 77,
           "firstDate": "2026-08-04",
@@ -7085,7 +7085,7 @@
             "price": 698.22,
             "priceIndex": 81.09,
             "sectorIndex": 78.1,
-            "volume": 25003788
+            "volume": 25102600
           }
         ],
         "score": 59.0,
@@ -7215,7 +7215,7 @@
           ],
           "method": "EPS修正来自Yahoo当前、30日前和60日前一致预期；收入修正由每日时点快照计算。"
         },
-        "scoreChange7d": 1.8,
+        "scoreChange7d": -14.7,
         "historyStatus": {
           "points": 77,
           "firstDate": "2026-08-04",
@@ -9716,7 +9716,7 @@
             "price": 136.67,
             "priceIndex": 62.82,
             "sectorIndex": 78.1,
-            "volume": 156153949
+            "volume": 157056000
           }
         ],
         "score": 55.4,
@@ -9845,7 +9845,7 @@
           ],
           "method": "EPS修正来自Yahoo当前、30日前和60日前一致预期；收入修正由每日时点快照计算。"
         },
-        "scoreChange7d": 1.6,
+        "scoreChange7d": 3.3,
         "historyStatus": {
           "points": 77,
           "firstDate": "2026-08-04",
@@ -10983,8 +10983,8 @@
           "breakDate": "2026-10-14",
           "firstCutDate": null,
           "lagDays": null,
-          "waitingDays": 77,
-          "label": "股价已先跌77天，机构尚未下调"
+          "waitingDays": 78,
+          "label": "股价已先跌78天，机构尚未下调"
         },
         "targetEvents": [
           {
@@ -12028,7 +12028,7 @@
             "price": 26.07,
             "priceIndex": 82.87,
             "sectorIndex": 78.1,
-            "volume": 14913340
+            "volume": 14995500
           }
         ],
         "score": 51.0,
@@ -12158,7 +12158,7 @@
           ],
           "method": "EPS修正来自Yahoo当前、30日前和60日前一致预期；收入修正由每日时点快照计算。"
         },
-        "scoreChange7d": -10.0,
+        "scoreChange7d": -8.8,
         "historyStatus": {
           "points": 77,
           "firstDate": "2026-08-04",
@@ -14637,7 +14637,7 @@
             "price": 393.69,
             "priceIndex": 93.2,
             "sectorIndex": 78.1,
-            "volume": 16362770
+            "volume": 16396400
           }
         ],
         "score": 44.2,
@@ -14767,7 +14767,7 @@
           ],
           "method": "EPS修正来自Yahoo当前、30日前和60日前一致预期；收入修正由每日时点快照计算。"
         },
-        "scoreChange7d": 1.0,
+        "scoreChange7d": -7.9,
         "historyStatus": {
           "points": 77,
           "firstDate": "2026-08-04",
