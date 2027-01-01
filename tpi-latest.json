@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-31T21:56:47.262007+00:00",
+  "asOf": "2027-01-01T02:51:32.449900+00:00",
   "version": "0.4-expectations-event-history",
   "status": "live",
   "cacheSeconds": 300,
@@ -227,10 +227,10 @@
           "phase": "escalation"
         },
         {
-          "title": "Trump tariffs fallout: US court order expands IEEPA refunds to fully liquidated entries - Undercurrent News",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5lbDBwSXYtSDBMaGNCMXNiVm1QU0htVGlHU1FDVi1NVE5zai11TmpKc2hydkt1elpKVjZTOVhLNW56clZEZmNmRWtCb1hFYzdIWWdkOFFfeEZVUml0Vm1EaFllV1ZubjJrcUVuLVE5dkVVSEdG?oc=5",
-          "source": "Undercurrent News",
-          "publishedAt": "2026-08-11T07:00:00+00:00",
+          "title": "Democratic wins would shift Congress' trade debate but fall short of US tariff rollbacks - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObVJlTmFuVEh3WkZZZS12S0NPTjRoamIzUVJCNURKWHl6QzR5eHpjT0pobGt0b0ZSLWw0TE1seWV0S1ZLRjJOb1ByZWVCVmJEcXRlZ29kbzA0X0ppTmVTZ1M4cHVSRnhWMy1USGxhTmtROFU0V3luU1lsWTlkeVFqU3BwUXlQaTU2NEpPNC1xRTE0TlFyRjJYd1ZCNlhsZHFiaFpFbGNlem9pdm0teVZaUExyY2x6QTFnWUQzamdDYlpVT0hlUXdfY1h0bks0Zw?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2026-11-01T07:00:00+00:00",
           "phase": "escalation"
         }
       ],
@@ -242,7 +242,7 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+tariffs+trade+exemption+delay+deal&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-12-31T21:56:46.162479+00:00",
+      "updatedAt": "2027-01-01T02:51:31.446295+00:00",
       "phaseLabel": "强硬升级",
       "pressureInteraction": "强硬升级与高压力并存，最容易出现高波动和后续政策修正。"
     },
@@ -251,10 +251,10 @@
       "name": "科技与出口管制",
       "phase": "escalation",
       "phaseCounts": {
-        "escalation": 2,
+        "escalation": 1,
         "softening": 0,
         "execution": 0,
-        "monitoring": 6
+        "monitoring": 7
       },
       "items": [
         {
@@ -294,7 +294,7 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+semiconductor+AI+export+controls+sanctions+waiver&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-12-31T21:56:45.982292+00:00",
+      "updatedAt": "2027-01-01T02:51:31.533955+00:00",
       "phaseLabel": "强硬升级",
       "pressureInteraction": "强硬升级与高压力并存，最容易出现高波动和后续政策修正。"
     },
@@ -320,14 +320,14 @@
           "title": "Iran says it is ready for renewed war as Trump weighs resuming strikes - Reuters",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
           "source": "Reuters",
-          "publishedAt": "2026-12-31T21:13:56+00:00",
+          "publishedAt": "2026-12-31T23:26:00+00:00",
           "phase": "escalation"
         },
         {
-          "title": "Iran declares it's 'ready for war' as Trump reportedly weighs renewed military strikes - Fox News",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNEttWnV6WTZ6aGhKbkNtQ1BqUkdZSEk3SFFDdEFhc3FXTFdTRnRNSlpUTV9GN1pGbmZ2WmVFNm9nT3VHRWZ1R1ZnRjZycGNDRG9JUGV3Y2p1am1qT2ZrVGZtZjJwZnRwS2JZb29qMXd0enJDd0U2REJ1dThzQ3F1SUV0Y0RfcEphOHBOOUQtRkNWTXp3SEViSzc2ZzZzckRGdk9CZ2Zoekxjd9IBrwFBVV95cUxOVDlOVmNycDhZTWlaTE9WTkxPUnY1YWVRdHlrV09pR2J3QnZ4Tkc0ZU1CaFZ1OGtlbkZnNGExYjl4UUtzNW1ycUE2MEE4aWZtN2FiTHdRSmJNVTdEVF9mQjNKRFQ5MW1aWnE2QlI1azE0UXBObllRbkhfVGRKa3NqYnpIa3pDSjdON1YwOHNXZDFUNkY0ZjFJZHZLYUsyb2puVjcyVG9NRUloTFU0ZkFJ?oc=5",
-          "source": "Fox News",
-          "publishedAt": "2026-12-31T16:00:50+00:00",
+          "title": "Trump calls Cuba strikes 'limited, measured, planned' in formal notification to Congress - PBS",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONS1vVnFzd1VNMkZ5OVhoZnI3OTQ4Rlo0S2JsVm1yalBDakVReE9LaWJXYmVjS2NhYW14ZHNHN1NKS0tmR2c5WWZ5T3hWbWtyZEZ1RDNyUHpRcG41LXFPN0JES09GTXcxV2c0eWt5b1NZTG1SWFBHa3RkMGhlUFYxS2RxVy1mdi1RMXZxRHNfUWx2U0JXS0NQUTdqRXFySUhQNndlZGRrMl80R0Y5YTAybms0WmUzMzI5emV0dlRCbw?oc=5",
+          "source": "PBS",
+          "publishedAt": "2026-12-31T00:47:30+00:00",
           "phase": "escalation"
         },
         {
@@ -346,7 +346,7 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+military+strike+ceasefire+talks+sanctions&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-12-31T21:56:46.035200+00:00",
+      "updatedAt": "2027-01-01T02:51:31.369129+00:00",
       "phaseLabel": "强硬升级",
       "pressureInteraction": "强硬升级与高压力并存，最容易出现高波动和后续政策修正。"
     },
@@ -398,7 +398,7 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+tax+spending+budget+manufacturing+subsidy+policy&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-12-31T21:56:46.198851+00:00",
+      "updatedAt": "2027-01-01T02:51:31.473091+00:00",
       "phaseLabel": "强硬升级",
       "pressureInteraction": "强硬升级与高压力并存，最容易出现高波动和后续政策修正。"
     }
@@ -406,7 +406,7 @@
   "policyEventErrors": {},
   "institutionalCrowding": {
     "status": "live",
-    "asOf": "2026-12-31T21:56:47.259813+00:00",
+    "asOf": "2027-01-01T02:51:32.448055+00:00",
     "aggregateScore": 68.2,
     "aggregateLabel": "偏高",
     "highRiskCount": 4,
@@ -1821,7 +1821,7 @@
             "price": 155.54,
             "priceIndex": 73.26,
             "sectorIndex": 76.19,
-            "volume": 12083725
+            "volume": 12194600
           }
         ],
         "score": 79.4,
@@ -1834,7 +1834,7 @@
         ],
         "metrics": {
           "bullishShare": 88.1,
-          "bullishShare3mAgo": 87.0,
+          "bullishShare3mAgo": null,
           "targetMean": 254.86,
           "targetMedian": 250.0,
           "targetLow": 145.0,
@@ -3104,8 +3104,8 @@
           "breakDate": "2026-10-14",
           "firstCutDate": null,
           "lagDays": null,
-          "waitingDays": 78,
-          "label": "股价已先跌78天，机构尚未下调"
+          "waitingDays": 79,
+          "label": "股价已先跌79天，机构尚未下调"
         },
         "targetEvents": [
           {
@@ -4468,10 +4468,10 @@
             "price": 680.03,
             "priceIndex": 78.3,
             "sectorIndex": 76.19,
-            "volume": 26437819
+            "volume": 26664600
           }
         ],
-        "score": 77.8,
+        "score": 77.5,
         "zone": "distribution_risk",
         "label": "派发风险",
         "evidence": [
@@ -4480,19 +4480,19 @@
           "股价走弱但评级尚未松动"
         ],
         "metrics": {
-          "bullishShare": 87.8,
+          "bullishShare": 87.5,
           "bullishShare3mAgo": 91.8,
-          "targetMean": 1287.37,
-          "targetMedian": 1175.0,
+          "targetMean": 1249.31,
+          "targetMedian": 1150.0,
           "targetLow": 361.0,
-          "targetHigh": 3000.0,
-          "targetUpside": 89.3,
+          "targetHigh": 2000.0,
+          "targetUpside": 83.7,
           "return5d": -11.8,
           "return20d": -5.5,
           "drawdown3m": -37.5,
           "targetRaises45d": 0,
           "targetCuts45d": 0,
-          "analystCount": 46,
+          "analystCount": 45,
           "epsChange30d": 3.7,
           "epsChange60d": 3.2,
           "revenueChange30d": 11.0,
@@ -4505,14 +4505,14 @@
             "endDate": "2027-02-28",
             "eps": {
               "current": 43.59166,
-              "value30dAgo": 42.05653,
+              "value30dAgo": 42.02439,
               "value60dAgo": 42.24979,
               "change30d": 3.7,
               "change60d": 3.2
             },
             "revenue": {
               "current": 68548971780.0,
-              "value30dAgo": 61757870260.0,
+              "value30dAgo": 61756168190.0,
               "value60dAgo": 61744368110.0,
               "change30d": 11.0,
               "change60d": 11.0,
@@ -4525,14 +4525,14 @@
               "endDate": "2027-02-28",
               "eps": {
                 "current": 43.59166,
-                "value30dAgo": 42.05653,
+                "value30dAgo": 42.02439,
                 "value60dAgo": 42.24979,
                 "change30d": 3.7,
                 "change60d": 3.2
               },
               "revenue": {
                 "current": 68548971780.0,
-                "value30dAgo": 61757870260.0,
+                "value30dAgo": 61756168190.0,
                 "value60dAgo": 61744368110.0,
                 "change30d": 11.0,
                 "change60d": 11.0,
@@ -4544,9 +4544,9 @@
               "endDate": "2027-05-31",
               "eps": {
                 "current": 47.03161,
-                "value30dAgo": 45.60098,
+                "value30dAgo": 45.50134,
                 "value60dAgo": 46.00048,
-                "change30d": 3.1,
+                "change30d": 3.4,
                 "change60d": 2.2
               },
               "revenue": {
@@ -4563,9 +4563,9 @@
               "endDate": "2027-08-31",
               "eps": {
                 "current": 180.21565,
-                "value30dAgo": 175.08318,
+                "value30dAgo": 174.83574,
                 "value60dAgo": 175.4103,
-                "change30d": 2.9,
+                "change30d": 3.1,
                 "change60d": 2.7
               },
               "revenue": {
@@ -4581,14 +4581,14 @@
               "period": "+1y",
               "endDate": "2028-08-31",
               "eps": {
-                "current": 207.57639,
-                "value30dAgo": 204.98972,
+                "current": 208.03116,
+                "value30dAgo": 203.99416,
                 "value60dAgo": 207.76048,
-                "change30d": 1.3,
-                "change60d": -0.1
+                "change30d": 2.0,
+                "change60d": 0.1
               },
               "revenue": {
-                "current": 317398650010.0,
+                "current": 317947455830.0,
                 "value30dAgo": null,
                 "value60dAgo": null,
                 "change30d": null,
@@ -4599,7 +4599,7 @@
           ],
           "method": "EPS修正来自Yahoo当前、30日前和60日前一致预期；收入修正由每日时点快照计算。"
         },
-        "scoreChange7d": 4.1,
+        "scoreChange7d": 2.4,
         "historyStatus": {
           "points": 78,
           "firstDate": "2026-08-04",
@@ -7114,7 +7114,7 @@
             "price": 134.85,
             "priceIndex": 62.0,
             "sectorIndex": 76.19,
-            "volume": 139197938
+            "volume": 140789800
           }
         ],
         "score": 71.1,
@@ -9759,10 +9759,10 @@
             "price": 466.37,
             "priceIndex": 98.32,
             "sectorIndex": 76.19,
-            "volume": 15682999
+            "volume": 15765300
           }
         ],
-        "score": 71.1,
+        "score": 71.0,
         "zone": "crowded",
         "label": "一致预期拥挤",
         "evidence": [
@@ -9771,23 +9771,23 @@
           "股价走弱但评级尚未松动"
         ],
         "metrics": {
-          "bullishShare": 87.0,
+          "bullishShare": 86.8,
           "bullishShare3mAgo": 80.4,
-          "targetMean": 643.33,
+          "targetMean": 644.24,
           "targetMedian": 650.0,
           "targetLow": 500.0,
           "targetHigh": 1250.0,
-          "targetUpside": 37.9,
+          "targetUpside": 38.1,
           "return5d": -4.4,
           "return20d": 1.9,
           "drawdown3m": -28.2,
           "targetRaises45d": 0,
           "targetCuts45d": 0,
-          "analystCount": 49,
-          "epsChange30d": 0.3,
+          "analystCount": 48,
+          "epsChange30d": 0.2,
           "epsChange60d": 10.7,
-          "revenueChange30d": 0.0,
-          "revenueChange60d": 30.4
+          "revenueChange30d": -0.0,
+          "revenueChange60d": 30.3
         },
         "expectations": {
           "primaryPeriod": "0q",
@@ -9795,18 +9795,18 @@
             "period": "0q",
             "endDate": "2026-12-31",
             "eps": {
-              "current": 2.93762,
-              "value30dAgo": 2.92794,
-              "value60dAgo": 2.65405,
-              "change30d": 0.3,
+              "current": 2.93647,
+              "value30dAgo": 2.93078,
+              "value60dAgo": 2.65307,
+              "change30d": 0.2,
               "change60d": 10.7
             },
             "revenue": {
-              "current": 17056738549.0,
+              "current": 17054088220.0,
               "value30dAgo": 17056738549.0,
-              "value60dAgo": 13083021310.0,
-              "change30d": 0.0,
-              "change60d": 30.4,
+              "value60dAgo": 13092087100.0,
+              "change30d": -0.0,
+              "change60d": 30.3,
               "historyStatus": "ready"
             }
           },
@@ -9815,18 +9815,18 @@
               "period": "0q",
               "endDate": "2026-12-31",
               "eps": {
-                "current": 2.93762,
-                "value30dAgo": 2.92794,
-                "value60dAgo": 2.65405,
-                "change30d": 0.3,
+                "current": 2.93647,
+                "value30dAgo": 2.93078,
+                "value60dAgo": 2.65307,
+                "change30d": 0.2,
                 "change60d": 10.7
               },
               "revenue": {
-                "current": 17056738549.0,
+                "current": 17054088220.0,
                 "value30dAgo": 17056738549.0,
-                "value60dAgo": 13083021310.0,
-                "change30d": 0.0,
-                "change60d": 30.4,
+                "value60dAgo": 13092087100.0,
+                "change30d": -0.0,
+                "change60d": 30.3,
                 "historyStatus": "ready"
               }
             },
@@ -9834,14 +9834,14 @@
               "period": "+1q",
               "endDate": "2027-03-31",
               "eps": {
-                "current": 3.30481,
-                "value30dAgo": 3.29648,
-                "value60dAgo": 3.01934,
-                "change30d": 0.3,
-                "change60d": 9.5
+                "current": 3.30809,
+                "value30dAgo": 3.30481,
+                "value60dAgo": 3.0086,
+                "change30d": 0.1,
+                "change60d": 10.0
               },
               "revenue": {
-                "current": 19095058680.0,
+                "current": 19071094890.0,
                 "value30dAgo": null,
                 "value60dAgo": null,
                 "change30d": null,
@@ -9853,14 +9853,14 @@
               "period": "0y",
               "endDate": "2026-12-31",
               "eps": {
-                "current": 8.09416,
-                "value30dAgo": 8.08925,
-                "value60dAgo": 7.57694,
-                "change30d": 0.1,
-                "change60d": 6.8
+                "current": 8.0938,
+                "value30dAgo": 8.09175,
+                "value60dAgo": 7.58211,
+                "change30d": 0.0,
+                "change60d": 6.7
               },
               "revenue": {
-                "current": 52249199690.0,
+                "current": 52247758380.0,
                 "value30dAgo": null,
                 "value60dAgo": null,
                 "change30d": null,
@@ -9872,14 +9872,14 @@
               "period": "+1y",
               "endDate": "2027-12-31",
               "eps": {
-                "current": 17.65288,
-                "value30dAgo": 17.63825,
-                "value60dAgo": 15.85599,
-                "change30d": 0.1,
-                "change60d": 11.3
+                "current": 17.66877,
+                "value30dAgo": 17.60615,
+                "value60dAgo": 15.95855,
+                "change30d": 0.4,
+                "change60d": 10.7
               },
               "revenue": {
-                "current": 96002442070.0,
+                "current": 95993281700.0,
                 "value30dAgo": null,
                 "value60dAgo": null,
                 "change30d": null,
@@ -9890,7 +9890,7 @@
           ],
           "method": "EPS修正来自Yahoo当前、30日前和60日前一致预期；收入修正由每日时点快照计算。"
         },
-        "scoreChange7d": -4.8,
+        "scoreChange7d": -6.5,
         "historyStatus": {
           "points": 78,
           "firstDate": "2026-08-04",
@@ -12383,10 +12383,10 @@
             "price": 386.85,
             "priceIndex": 92.97,
             "sectorIndex": 76.19,
-            "volume": 14105244
+            "volume": 14154300
           }
         ],
-        "score": 58.9,
+        "score": 59.2,
         "zone": "watch",
         "label": "观察背离",
         "evidence": [
@@ -12394,21 +12394,21 @@
           "目标价隐含空间偏乐观"
         ],
         "metrics": {
-          "bullishShare": 94.1,
-          "bullishShare3mAgo": 94.0,
-          "targetMean": 502.07,
+          "bullishShare": 94.0,
+          "bullishShare3mAgo": null,
+          "targetMean": 504.28,
           "targetMedian": 490.0,
           "targetLow": 350.0,
           "targetHigh": 690.0,
-          "targetUpside": 29.8,
+          "targetUpside": 30.4,
           "return5d": -3.2,
           "return20d": 13.7,
           "drawdown3m": -4.3,
           "targetRaises45d": 0,
           "targetCuts45d": 0,
-          "analystCount": 47,
-          "epsChange30d": 4.2,
-          "epsChange60d": 4.4,
+          "analystCount": 46,
+          "epsChange30d": 4.3,
+          "epsChange60d": 4.3,
           "revenueChange30d": 11.2,
           "revenueChange60d": 11.2
         },
@@ -12418,14 +12418,14 @@
             "period": "0q",
             "endDate": "2026-10-31",
             "eps": {
-              "current": 4.26137,
+              "current": 4.26172,
               "value30dAgo": 4.08779,
-              "value60dAgo": 4.08301,
-              "change30d": 4.2,
-              "change60d": 4.4
+              "value60dAgo": 4.08779,
+              "change30d": 4.3,
+              "change60d": 4.3
             },
             "revenue": {
-              "current": 38800472370.0,
+              "current": 38801644780.0,
               "value30dAgo": 34906205760.0,
               "value60dAgo": 34906205760.0,
               "change30d": 11.2,
@@ -12438,14 +12438,14 @@
               "period": "0q",
               "endDate": "2026-10-31",
               "eps": {
-                "current": 4.26137,
+                "current": 4.26172,
                 "value30dAgo": 4.08779,
-                "value60dAgo": 4.08301,
-                "change30d": 4.2,
-                "change60d": 4.4
+                "value60dAgo": 4.08779,
+                "change30d": 4.3,
+                "change60d": 4.3
               },
               "revenue": {
-                "current": 38800472370.0,
+                "current": 38801644780.0,
                 "value30dAgo": 34906205760.0,
                 "value60dAgo": 34906205760.0,
                 "change30d": 11.2,
@@ -12457,14 +12457,14 @@
               "period": "+1q",
               "endDate": "2027-01-31",
               "eps": {
-                "current": 4.62332,
-                "value30dAgo": 4.47971,
-                "value60dAgo": 4.46915,
-                "change30d": 3.2,
-                "change60d": 3.4
+                "current": 4.62402,
+                "value30dAgo": 4.4735,
+                "value60dAgo": 4.47971,
+                "change30d": 3.4,
+                "change60d": 3.2
               },
               "revenue": {
-                "current": 42021510290.0,
+                "current": 42014400630.0,
                 "value30dAgo": null,
                 "value60dAgo": null,
                 "change30d": null,
@@ -12476,14 +12476,14 @@
               "period": "0y",
               "endDate": "2026-10-31",
               "eps": {
-                "current": 19.75174,
+                "current": 19.74802,
                 "value30dAgo": 19.39576,
                 "value60dAgo": 19.39576,
                 "change30d": 1.8,
                 "change60d": 1.8
               },
               "revenue": {
-                "current": 179121678000.0,
+                "current": 179020104440.0,
                 "value30dAgo": null,
                 "value60dAgo": null,
                 "change30d": null,
@@ -12495,14 +12495,14 @@
               "period": "+1y",
               "endDate": "2027-10-31",
               "eps": {
-                "current": 30.80855,
-                "value30dAgo": 30.50431,
+                "current": 30.78443,
+                "value30dAgo": 30.18451,
                 "value60dAgo": 30.36103,
-                "change30d": 1.0,
-                "change60d": 1.5
+                "change30d": 2.0,
+                "change60d": 1.4
               },
               "revenue": {
-                "current": 280282375050.0,
+                "current": 280027653250.0,
                 "value30dAgo": null,
                 "value60dAgo": null,
                 "change30d": null,
@@ -12513,7 +12513,7 @@
           ],
           "method": "EPS修正来自Yahoo当前、30日前和60日前一致预期；收入修正由每日时点快照计算。"
         },
-        "scoreChange7d": 6.8,
+        "scoreChange7d": 7.0,
         "historyStatus": {
           "points": 78,
           "firstDate": "2026-08-04",
@@ -13665,8 +13665,8 @@
           "breakDate": "2026-10-14",
           "firstCutDate": null,
           "lagDays": null,
-          "waitingDays": 78,
-          "label": "股价已先跌78天，机构尚未下调"
+          "waitingDays": 79,
+          "label": "股价已先跌79天，机构尚未下调"
         },
         "targetEvents": [
           {
@@ -14688,7 +14688,7 @@
             "price": 25.65,
             "priceIndex": 81.17,
             "sectorIndex": 76.19,
-            "volume": 16818793
+            "volume": 16877600
           }
         ],
         "score": 51.0,
@@ -14818,7 +14818,7 @@
           ],
           "method": "EPS修正来自Yahoo当前、30日前和60日前一致预期；收入修正由每日时点快照计算。"
         },
-        "scoreChange7d": -8.8,
+        "scoreChange7d": 0.8,
         "historyStatus": {
           "points": 78,
           "firstDate": "2026-08-04",
